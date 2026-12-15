@@ -1,147 +1,140 @@
 <a name="top"></a>
 
 <p align="center">
+  <a href="README.md"><img src="assets/readme/lang-it-on.png" height="38" alt="Italiano (pagina attuale)"></a>
+  &nbsp;
+  <a href="README.en.md"><img src="assets/readme/lang-en-off.png" height="38" alt="Read this page in English"></a>
+</p>
+
+<p align="center">
   <a href="https://alenurdewa.github.io/Programmazione1Lab/">
-    <img src="assets/readme/hero.gif" width="100%" alt="Programmazione 1 Lab by Alessandro Nur Dewa Berti. C++ at UniTrento, 2026–2027. An animated example traces the sum of the digits of 472 to the result 13.">
+    <img src="assets/readme/hero-it.png" width="100%" alt="Programmazione 1 Lab di Alessandro Nur Dewa Berti. C++ all'Università di Trento, 2026–2027. Un esempio animato traccia la somma delle cifre di 472 fino al risultato 13.">
   </a>
 </p>
 
-<h1 align="center">A place to turn code into understanding.</h1>
+<h1 align="center">Un posto dove trasformare il codice in comprensione.</h1>
 
 <p align="center">
-  My Programming 1 journey at the University of Trento.<br>
-  Lab exercises, experiments, mistakes worth learning from, and a guide to connect the dots.
+  Il mio percorso in Programmazione 1 all'Università di Trento.<br>
+  Esercizi di laboratorio, esperimenti, errori da cui imparare e una guida per collegare i punti.
 </p>
 
 <p align="center">
-  <img src="assets/readme/cpp.png" height="34" alt="C++ · imperative programming">
-  <a href="https://github.com/alenurdewa"><img src="assets/readme/github.png" height="34" alt="GitHub · alenurdewa"></a>
-  <a href="https://www.instagram.com/alessandronur/"><img src="assets/readme/instagram.png" height="34" alt="Instagram · @alessandronur"></a>
+  <a href="https://github.com/alenurdewa"><img src="assets/readme/badge-github.png" height="34" alt="GitHub · alenurdewa"></a>
+  <a href="https://www.instagram.com/alessandronur/"><img src="assets/readme/badge-instagram.png" height="34" alt="Instagram · @alessandronur"></a>
+  <img src="assets/readme/badge-cpp.png" height="34" alt="C++ 17">
 </p>
 
 <p align="center">
-  <a href="https://alenurdewa.github.io/Programmazione1Lab/"><strong>Open the study guide</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#the-learning-path">Learning path</a>
-  &nbsp; / &nbsp;
-  <a href="#inside-the-lab">Explore the lab</a>
-  &nbsp; / &nbsp;
-  <a href="#run-an-exercise">Run an exercise</a>
+  <a href="https://alenurdewa.github.io/Programmazione1Lab/"><strong>Apri la guida di studio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#il-percorso">Il percorso</a>
+  &nbsp;·&nbsp;
+  <a href="#dentro-il-laboratorio">Dentro il laboratorio</a>
+  &nbsp;·&nbsp;
+  <a href="#esegui-un-esercizio">Esegui un esercizio</a>
 </p>
 
-<br>
+<img src="assets/readme/divider.png" width="100%" alt="">
 
-## The study companion
+## La guida di studio
 
-[![Open the study guide: 19 modules, worked examples and independent practice.](assets/readme/open-guide.png)](https://alenurdewa.github.io/Programmazione1Lab/)
+[![Apri la guida di studio: 19 moduli, esempi svolti ed esercizi autonomi.](assets/readme/open-guide-it.png)](https://alenurdewa.github.io/Programmazione1Lab/)
 
-The [interactive guide](https://alenurdewa.github.io/Programmazione1Lab/) brings the course material and these exercises into a gradual study path. It starts with the basics and continues through recursion, memory, lists, stacks, queues, and binary search trees.
+La [guida interattiva](https://alenurdewa.github.io/Programmazione1Lab/) porta il materiale del corso e questi esercizi in un percorso di studio graduale. Parte dalle basi e arriva a ricorsione, memoria, liste, pile, code e alberi binari di ricerca.
 
-| In the guide | What it helps you do |
+| Nella guida | A cosa serve |
 |:---|:---|
-| **19 study modules** | Build on one idea at a time, with clear checkpoints |
-| **Explanations and C++ examples** | Understand why the code works before reusing it |
-| **Independent exercises** | Check what you can actually write without a solution |
-| **Search and navigation** | Jump straight to a concept when you need it |
-| **Completion tracking** | Keep a personal record of the modules you have practised |
-| **Light / dark themes and print layout** | Read comfortably or print from your browser |
+| **19 moduli di studio** | Costruire un'idea alla volta, con verifiche chiare |
+| **Spiegazioni ed esempi in C++** | Capire perché il codice funziona prima di riusarlo |
+| **Esercizi autonomi** | Controllare cosa sai scrivere davvero, senza soluzione a vista |
+| **Ricerca e navigazione** | Andare dritto a un concetto quando serve |
+| **Tracciamento dei progressi** | Tenere un registro personale dei moduli già esercitati |
+| **Tema chiaro e scuro, layout di stampa** | Leggere comodamente o stampare dal browser |
 
 <p>
-  <a href="https://alenurdewa.github.io/Programmazione1Lab/"><strong>Read online ↗</strong></a>
+  <a href="https://alenurdewa.github.io/Programmazione1Lab/"><strong>Leggi online ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="docs/index.html">View the HTML source</a>
+  <a href="docs/index.html">Sorgente HTML</a>
   &nbsp; · &nbsp;
-  <a href="https://didatticaonline.unitn.it/dol/course/view.php?id=44440">Official course on Moodle</a>
+  <a href="https://didatticaonline.unitn.it/dol/course/view.php?id=44440">Corso ufficiale su Moodle</a>
 </p>
 
-The guide is written in **Italian**; this README is in English. Completion marks are saved in the current browser and do not sync across devices. The guide identifies its written sources and coverage; lecture videos were not included in its preparation.
+La guida è scritta in **italiano**; questa pagina è disponibile in italiano e in [inglese](README.en.md). I segni di completamento sono salvati nel browser in uso e non si sincronizzano tra dispositivi. La guida indica le fonti scritte e la copertura; le videolezioni non sono state usate per prepararla.
 
 <br>
 
-## The learning path
+## Il percorso
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>01 / Understand</h3>
-      <p>Read the problem. Identify the inputs, the expected result, and the rules your solution must follow.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>02 / Build</h3>
-      <p>Write a small solution yourself. Trace the values, draw the pointers, and explain the recursive calls.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>03 / Verify</h3>
-      <p>Compile, test the boundaries, and try a fresh variation before calling the topic complete.</p>
-    </td>
-  </tr>
-</table>
+![Tre passi: capisci, costruisci, verifica.](assets/readme/path-it.png)
 
-| Stage | Topics | Guide |
+![Mappa del percorso in sei tappe, dai fondamenti ai tipi di dato astratti, per un totale di 19 moduli.](assets/readme/stages-it.png)
+
+| Tappa | Argomenti | Guida |
 |:---|:---|:---|
-| **01 — Foundations** | Compilation, types, number representation, operators, conditions, loops | [Modules 01–04](https://alenurdewa.github.io/Programmazione1Lab/#m01) |
-| **02 — Functions & memory** | References, pointers, parameter passing, recursion | [Modules 05–07](https://alenurdewa.github.io/Programmazione1Lab/#m05) |
-| **03 — Sequences & algorithms** | Arrays, searching, sorting, matrices, strings, files | [Modules 08–12](https://alenurdewa.github.io/Programmazione1Lab/#m08) |
-| **04 — Structured data** | Dynamic allocation, structs, modules, linked lists | [Modules 13–16](https://alenurdewa.github.io/Programmazione1Lab/#m13) |
-| **05 — Abstract data types** | Stacks, queues, binary trees, binary search trees | [Modules 17–18](https://alenurdewa.github.io/Programmazione1Lab/#m17) |
-| **06 — Put it together** | Combined problems, specification constraints, independent checks | [Module 19](https://alenurdewa.github.io/Programmazione1Lab/#m19) |
+| **01 — Fondamenti** | Compilazione, tipi, rappresentazione dei numeri, operatori, condizioni, cicli | [Moduli 01–04](https://alenurdewa.github.io/Programmazione1Lab/#m01) |
+| **02 — Funzioni e memoria** | Riferimenti, puntatori, passaggio dei parametri, ricorsione | [Moduli 05–07](https://alenurdewa.github.io/Programmazione1Lab/#m05) |
+| **03 — Sequenze e algoritmi** | Array, ricerca, ordinamento, matrici, stringhe, file | [Moduli 08–12](https://alenurdewa.github.io/Programmazione1Lab/#m08) |
+| **04 — Dati strutturati** | Allocazione dinamica, struct, moduli, liste concatenate | [Moduli 13–16](https://alenurdewa.github.io/Programmazione1Lab/#m13) |
+| **05 — Tipi di dato astratti** | Pile, code, alberi binari, alberi binari di ricerca | [Moduli 17–18](https://alenurdewa.github.io/Programmazione1Lab/#m17) |
+| **06 — Mettere insieme** | Problemi combinati, vincoli di specifica, verifiche autonome | [Modulo 19](https://alenurdewa.github.io/Programmazione1Lab/#m19) |
 
 <br>
 
-![Animated recursion trace: sumDigits(472) calls sumDigits(47), which calls sumDigits(4). The return values are 4, 11, and 13.](assets/readme/recursion.gif)
+![Traccia animata della ricorsione: sumDigits(472) chiama sumDigits(47), che chiama sumDigits(4). I valori restituiti sono 4, 11 e 13.](assets/readme/recursion-it.png)
 
-<p align="center"><sub>A small illustration of the method: follow the calls down, then understand how the result comes back.</sub></p>
+<p align="center"><sub>Una piccola illustrazione del metodo: segui le chiamate verso il basso, poi capisci come torna il risultato.</sub></p>
 
 <br>
 
-## Inside the lab
+## Dentro il laboratorio
 
-The dated folders follow the laboratory sessions. Some contain small standalone programs; others contain a module, a header, and a main program.
+Le cartelle con la data seguono le sessioni di laboratorio. Alcune contengono piccoli programmi autonomi; altre un modulo, un header e un programma principale.
 
-| Start here | Focus | Example |
+| Da dove iniziare | Tema | Esempio |
 |:---|:---|:---|
-| [First programs](22-09-26/) | Program structure and standard input/output | [Stream input/output](22-09-26/streamInOut.cpp) |
-| [Working with values](24-09-26/) | Arithmetic, conversions, characters | [Seconds since midnight](24-09-26/esercizioSecDaMezzanotte.cc) |
-| [Decisions and iteration](6-10-26/) | Conditions, validation, repeated computation | [Quadratic equations](6-10-26/esercizio6.cc) |
-| [Passing parameters](20-10-26/) | Values, references, pointers, multiple results | [Withdrawal simulation](20-10-26/alloSportello.cc) |
-| [Recursive thinking](27-10-26/) | Recursive and iterative approaches | [Euclid's GCD](27-10-26/massimoComDiv.cc) |
-| [Arrays and matrices](10-11-26/) | Dimensions, traversal, transposition | [Matrix exercises](10-11-26/es2.cc) |
-| [Text and files](12-11-26/) | Streams, characters, command-line arguments | [Character-by-character copy](12-11-26/es3.cc) |
-| [Records and modules](24-11-26/Esercizio1/) | Structs, file data, a menu-based program | [Subscription module](24-11-26/Esercizio1/sportello.h) |
-| [Linked structures](26-11-26/) | List creation, filtering, traversal, cleanup | [Linked lists](26-11-26/liste.cc) |
-| [Putting the pieces together](10-12-26/) | Dynamic matrices, RGB pixels, persistence | [Image module](10-12-26/immagine.cpp) |
+| [Primi programmi](22-09-26/) | Struttura di un programma, input/output standard | [Input/output con stream](22-09-26/streamInOut.cpp) |
+| [Lavorare con i valori](24-09-26/) | Aritmetica, conversioni, caratteri | [Secondi dalla mezzanotte](24-09-26/esercizioSecDaMezzanotte.cc) |
+| [Decisioni e iterazione](6-10-26/) | Condizioni, validazione, calcolo ripetuto | [Equazioni di secondo grado](6-10-26/esercizio6.cc) |
+| [Passare i parametri](20-10-26/) | Valori, riferimenti, puntatori, risultati multipli | [Simulazione di prelievo](20-10-26/alloSportello.cc) |
+| [Pensare in modo ricorsivo](27-10-26/) | Approcci ricorsivi e iterativi | [MCD di Euclide](27-10-26/massimoComDiv.cc) |
+| [Array e matrici](10-11-26/) | Dimensioni, scorrimento, trasposizione | [Esercizi sulle matrici](10-11-26/es2.cc) |
+| [Testo e file](12-11-26/) | Stream, caratteri, argomenti da riga di comando | [Copia carattere per carattere](12-11-26/es3.cc) |
+| [Record e moduli](24-11-26/Esercizio1/) | Struct, dati su file, programma a menu | [Modulo abbonamenti](24-11-26/Esercizio1/sportello.h) |
+| [Strutture concatenate](26-11-26/) | Creazione, filtraggio, visita e pulizia di liste | [Liste concatenate](26-11-26/liste.cc) |
+| [Mettere insieme i pezzi](10-12-26/) | Matrici dinamiche, pixel RGB, persistenza | [Modulo immagine](10-12-26/immagine.cpp) |
 
 <details>
-<summary><strong>Browse every dated session</strong></summary>
+<summary><strong>Sfoglia tutte le sessioni datate</strong></summary>
 
 <br>
 
-| September | October | November & December |
+| Settembre | Ottobre | Novembre e dicembre |
 |:---|:---|:---|
-| [22 September](22-09-26/) | [1 October](1-10-26/) | [10 November](10-11-26/) |
-| [24 September](24-09-26/) | [6 October](6-10-26/) | [12 November](12-11-26/) |
-| [29 September](29-09-26/) | [8 October](8-10-26/) | [19 November](19-11-26/) |
-| | [20 October](20-10-26/) | [24 November](24-11-26/Esercizio1/) |
-| | [22 October](22-10-26/) | [26 November](26-11-26/) |
-| | [27 October](27-10-26/) | [10 December](10-12-26/) |
-| | [29 October](29-10-26/) | |
+| [22 settembre](22-09-26/) | [1 ottobre](1-10-26/) | [10 novembre](10-11-26/) |
+| [24 settembre](24-09-26/) | [6 ottobre](6-10-26/) | [12 novembre](12-11-26/) |
+| [29 settembre](29-09-26/) | [8 ottobre](8-10-26/) | [19 novembre](19-11-26/) |
+| | [20 ottobre](20-10-26/) | [24 novembre](24-11-26/Esercizio1/) |
+| | [22 ottobre](22-10-26/) | [26 novembre](26-11-26/) |
+| | [27 ottobre](27-10-26/) | [10 dicembre](10-12-26/) |
+| | [29 ottobre](29-10-26/) | |
 
 </details>
 
-These are learning exercises: some are incomplete or contain mistakes. The guide includes a review of specific issues to practise spotting and correcting. Its theory coverage also extends beyond the examples currently present in the repository.
+Sono esercizi di studio: alcuni sono incompleti o contengono errori. La guida include una revisione di problemi specifici da imparare a riconoscere e correggere. La sua copertura teorica va oltre gli esempi presenti ora nel repository.
 
 <br>
 
-## Run an exercise
+## Esegui un esercizio
 
-Clone the repository and choose **one program** to compile. Many source files have their own `main`, so compiling every `.cc` together is not the intended workflow.
+Clona il repository e scegli **un solo programma** da compilare. Molti file sorgente hanno il proprio `main`, quindi compilare tutti i `.cc` insieme non è il flusso previsto.
 
 ```bash
 git clone https://github.com/alenurdewa/Programmazione1Lab.git
 cd Programmazione1Lab
 ```
 
-**A standalone exercise**
+**Un esercizio autonomo**
 
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic \
@@ -150,7 +143,7 @@ g++ -std=c++17 -Wall -Wextra -pedantic \
 ./clock
 ```
 
-**A program with a separate module**
+**Un programma con un modulo separato**
 
 ```bash
 cd 26-11-26
@@ -161,43 +154,37 @@ g++ -std=c++17 -Wall -Wextra -pedantic \
 ./lists numbers.txt
 ```
 
-The commands above use a Linux-style terminal and `g++`, matching the course environment. Some exercises use compiler extensions or need corrections; warnings are part of the learning process.
+I comandi usano un terminale in stile Linux e `g++`, come nell'ambiente del corso. Alcuni esercizi usano estensioni del compilatore o vanno corretti: gli avvisi fanno parte del percorso di apprendimento.
 
 <details>
-<summary><strong>Read the guide locally or publish it with GitHub Pages</strong></summary>
+<summary><strong>Leggi la guida in locale o pubblicala con GitHub Pages</strong></summary>
 
 <br>
 
-Open [`docs/index.html`](docs/index.html) in your browser after cloning or downloading the repository. The guide is a self-contained HTML file.
+Dopo aver clonato o scaricato il repository, apri [`docs/index.html`](docs/index.html) nel browser. La guida è un singolo file HTML autonomo.
 
-To publish it, use **Settings → Pages → Deploy from a branch**, select **main** and **/docs**, and save. The expected project URL is:
+Per pubblicarla, vai in **Settings → Pages → Deploy from a branch**, scegli **main** e **/docs**, poi salva. L'indirizzo previsto del progetto è:
 
 **https://alenurdewa.github.io/Programmazione1Lab/**
 
-The guide and its in-page links use that address. The README's visual assets live in [`assets/readme/`](assets/readme/), independently of the Pages source folder.
+La guida e i suoi collegamenti interni usano questo indirizzo. Le immagini del README stanno in [`assets/readme/`](assets/readme/), indipendentemente dalla cartella sorgente di Pages.
 
 </details>
 
 <br>
 
-## Behind the repository
+## Dietro il repository
 
-I'm **Alessandro Nur Dewa Berti**, a Computer Science student at the **University of Trento**, Italy. This repository documents my work through Programming 1: the exercises I try, the concepts I practise, and the connections I build along the way.
+Sono **Alessandro Nur Dewa Berti**, studente di Informatica all'**Università di Trento**. Questo repository documenta il mio lavoro in Programmazione 1: gli esercizi che provo, i concetti che esercito e i collegamenti che costruisco lungo la strada.
 
-<p>
-  <a href="https://github.com/alenurdewa"><img src="assets/readme/github.png" height="38" alt="Visit Alessandro's GitHub profile: alenurdewa"></a>
-  &nbsp;
-  <a href="https://www.instagram.com/alessandronur/"><img src="assets/readme/instagram.png" height="38" alt="Find Alessandro on Instagram: @alessandronur"></a>
-</p>
+**Contesto del corso:** Programmazione 1 · Prof. Marco Roveri · Laurea triennale in Informatica · anno accademico 2026/2027.
 
-**Course context:** Programmazione 1 · Prof. Marco Roveri · BSc in Computer Science · academic year 2026/2027.
-
-This is a personal study repository, not an official university resource. Course references belong to their respective authors; Moodle links require university access. The animated diagrams are original illustrations, not recordings of the website.
+Questo è un repository di studio personale, non una risorsa ufficiale dell'università. I riferimenti al corso appartengono ai rispettivi autori; i link a Moodle richiedono l'accesso di ateneo. I diagrammi animati sono illustrazioni originali, non registrazioni del sito.
 
 <br>
 
 <p align="center">
-  <img src="assets/readme/footer.png" width="100%" alt="Learn deliberately. Build with curiosity. Alessandro Nur Dewa Berti, Trento, Italy.">
+  <img src="assets/readme/footer-it.png" width="100%" alt="Impara con metodo. Costruisci con curiosità. Alessandro Nur Dewa Berti, Trento, Italia.">
 </p>
 
-<p align="center"><a href="#top">Back to the top ↑</a></p>
+<p align="center"><a href="#top">Torna in cima ↑</a></p>

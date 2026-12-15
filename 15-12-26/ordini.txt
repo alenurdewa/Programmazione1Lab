@@ -1,0 +1,5 @@
+125 Rossi 49.90
+42 Bianchi 120.50
+125 Rossi 15.20
+78 Verdi 80.00
+42 Bianchi 35.50
