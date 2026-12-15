@@ -1,0 +1,1112 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Guida graduale a Programmazione 1, UniTrento: teoria, esercizi e verifiche da Moodle e dalla repo di Alessandro."><title>Programmazione 1 · Guida graduale</title><style>
+:root{color-scheme:light;--bg:#f4f4ef;--paper:#fff;--text:#202b38;--muted:#607080;--line:#dce1df;--accent:#176854;--wash:#eaf3ed;--nav:#eef0e9;--code:#f1f3f5;--shadow:0 12px 40px #19322508}
+:root[data-theme=dark]{color-scheme:dark;--bg:#151c22;--paper:#1d2730;--text:#e6ecef;--muted:#a9b5bd;--line:#35434d;--accent:#93d9ba;--wash:#263c35;--nav:#19242a;--code:#162028;--shadow:none}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.76 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:3px}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button{border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--text);padding:8px 12px}button:hover{border-color:var(--accent)}
+.sidebar{position:fixed;inset:0 auto 0 0;width:292px;background:var(--nav);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:27px 19px;z-index:5}.brand{font-weight:750;font-size:19px;letter-spacing:-.7px}.brand small{font-size:11px;display:block;font-weight:600;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin-bottom:6px}.progressbox{padding:18px 0}.progressline{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}progress{display:block;width:100%;height:6px;margin:9px 0 2px;accent-color:var(--accent)}.search{border:1px solid var(--line);border-radius:8px;width:100%;padding:10px 12px;background:var(--paper);color:var(--text);font-size:13px;margin:0 0 15px}.nav{overflow:auto;scrollbar-width:thin;flex:1;padding-right:3px}.nav a{display:flex;align-items:flex-start;gap:10px;text-decoration:none;color:var(--muted);font-size:12px;line-height:1.5;padding:9px 7px;border-radius:7px}.nav a:hover,.nav a.active{background:var(--paper);color:var(--text)}.navnum{font-family:ui-monospace,monospace;font-size:11px;color:var(--accent);padding-top:2px}.navstatus{margin-left:auto}.nav a.done .navstatus:after{content:'✓';color:var(--accent);font-weight:800}.sidetools{display:flex;gap:6px;padding-top:16px;border-top:1px solid var(--line);margin-top:14px}.sidetools button{font-size:11px;flex:1;padding:7px 5px}.storage-note{font-size:10px;color:var(--muted);line-height:1.5;margin:10px 0 0}main{margin-left:292px;padding:48px clamp(24px,5vw,85px) 90px}.maininner{max-width:970px;margin:auto}.hero{padding:12px 0 35px}.eyebrow,.chapter-kicker{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:1.9px;text-transform:uppercase;color:var(--accent)}.hero h1{font-size:clamp(38px,5vw,64px);font-weight:740;line-height:1.06;letter-spacing:-2.7px;margin:16px 0 22px;max-width:800px}.hero h1 span{display:block;color:var(--accent);font-weight:450}.hero p{font-size:16px;color:var(--muted);max-width:700px}.metrics{display:flex;gap:32px;margin-top:27px}.metrics strong{font:600 26px/1.2 ui-monospace,monospace;color:var(--text);display:block}.metrics span{font-size:11px;color:var(--muted)}.scope{font-size:12px;color:var(--muted);margin:0 0 26px}.scope p{margin:9px 0}.scope h1{display:none}.scope details{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:13px 18px}.scope summary{cursor:pointer;font-weight:600;color:var(--text)}.chapter{border:1px solid var(--line);background:var(--paper);border-radius:15px;box-shadow:var(--shadow);padding:34px clamp(22px,3vw,44px);margin:0 0 24px;overflow-wrap:anywhere;scroll-margin-top:24px}.chapter h2{font-size:clamp(25px,2.7vw,34px);line-height:1.24;letter-spacing:-1px;margin:8px 0 26px}.chapter h3{font-size:19px;letter-spacing:-.3px;margin:32px 0 12px}.chapter p{margin:14px 0}.chapter ul,.chapter ol{padding-left:24px}.chapter li{padding-left:3px;margin:6px 0}.chapter strong{font-weight:700}.chapter [class*=language-]{font-size:13px}code{font:0.87em/1.55 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;background:var(--code);padding:2px 5px;border-radius:4px}pre{position:relative;background:var(--code);border:1px solid var(--line);border-radius:9px;padding:20px;overflow:auto;line-height:1.6;margin:22px 0}pre code{font-size:13px;background:none;padding:0;white-space:pre;display:block}.codewrap{position:relative}.copy{position:absolute;right:9px;top:8px;z-index:1;font-size:10px;padding:3px 8px;opacity:.8}.codewrap pre{padding-top:35px}.tablewrap{overflow:auto;margin:22px 0;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;font-size:13px;line-height:1.65;width:100%;min-width:480px}th{text-align:left;font-size:11px;font-weight:700;color:var(--muted);background:var(--wash);letter-spacing:.3px}th,td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}table code{font-size:11px}.completebar{margin-top:30px;padding:18px;border:1px solid var(--line);border-radius:9px;background:var(--wash)}.completebar label{display:flex;gap:12px;align-items:center;font-size:13px;font-weight:650;cursor:pointer}.completebar input{width:18px;height:18px;accent-color:var(--accent)}.completebar span{display:block;font-size:11px;color:var(--muted);margin:4px 0 0 30px}.mobilebar{display:none}.empty{padding:30px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}.footer{font-size:12px;color:var(--muted);padding:24px 0}[hidden]{display:none!important}.readinghint{border-left:3px solid var(--accent);padding-left:15px;font-size:13px;color:var(--muted);margin:28px 0}
+@media(max-width:1050px){.sidebar{width:254px}main{margin-left:254px;padding:35px 24px}.sidebar{padding:22px 14px}.nav a{font-size:11px}.chapter{padding:28px}}
+@media(max-width:760px){.sidebar{display:none;position:fixed;width:min(330px,90vw);box-shadow:20px 0 70px #0005}.sidebar.open{display:flex}.mobilebar{display:flex;align-items:center;justify-content:space-between;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 16px;position:sticky;top:0;z-index:4;font-size:12px}.mobilebar button{font-size:12px;padding:5px 10px}main{margin-left:0;padding:24px 14px 50px}.hero{padding:12px 7px 25px}.hero h1{font-size:43px;letter-spacing:-1.9px}.hero p{font-size:14px}.metrics{gap:24px}.chapter{padding:25px 20px;border-radius:11px;scroll-margin-top:65px}.chapter h2{font-size:27px}.chapter p,.chapter li{font-size:14px}pre code{font-size:12px}.scope{padding:0 5px}.completebar{padding:12px}.completebar span{margin-left:0}.metrics strong{font-size:23px}}
+@media print{html{scroll-behavior:auto}body{font-size:10.5pt;line-height:1.48;background:white;color:black}.sidebar,.mobilebar,.copy,.completebar,.empty,.readinghint{display:none!important}main{margin:0;padding:0}.maininner{max-width:none}.hero h1{font-size:30pt;letter-spacing:-1px}.hero p{font-size:11pt}.hero{padding:0 0 12pt}.metrics{display:none}.scope details{border:0;padding:0}.scope details>*{display:block}.scope summary{display:none}.scope{font-size:9pt}.chapter{border:0;box-shadow:none;padding:16pt 0 8pt;margin:0;border-radius:0;break-before:page}.chapter h2{font-size:20pt;line-height:1.15;break-after:avoid}.chapter h3{font-size:13pt;break-after:avoid}.chapter p{margin:8pt 0}pre{white-space:pre-wrap;overflow:visible;padding:10pt;border:1px solid #ccc;break-inside:avoid}pre code{white-space:pre-wrap;font-size:8pt}.tablewrap{overflow:visible;border:0}table{min-width:0;font-size:8.5pt}th,td{padding:6pt}tr{break-inside:avoid}a{color:inherit}.chapter[hidden]{display:block!important}.nav [hidden]{display:block!important}@page{size:A4;margin:16mm}}
+</style></head><body><aside class="sidebar" aria-label="Indice e strumenti"><div class="brand"><small>UniTrento / Informatica</small>Programmazione 1</div><div class="progressbox"><div class="progressline"><span>Il tuo percorso</span><strong id="count">0 / 19</strong></div><progress id="progress" value="0" max="19" aria-label="Moduli completati"></progress></div><label class="sr" for="search">Cerca un argomento</label><input class="search" id="search" type="search" placeholder="Cerca: ricorsione, file, puntatori…" aria-describedby="results"><span id="results" role="status" style="font-size:11px;color:var(--muted)"></span><nav class="nav" aria-label="Moduli"><a href="#m00" data-nav="m00"><span class="navnum">00</span><span>Come usare il percorso</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m01" data-nav="m01"><span class="navnum">01</span><span>Dal problema all’eseguibile</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m02" data-nav="m02"><span class="navnum">02</span><span>Tipi, valori e rappresentazione dei numeri</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m03" data-nav="m03"><span class="navnum">03</span><span>Operatori, caratteri e logica booleana</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m04" data-nav="m04"><span class="navnum">04</span><span>Condizioni e cicli: controllare il flusso</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m05" data-nav="m05"><span class="navnum">05</span><span>Riferimenti, puntatori e indirizzi</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m06" data-nav="m06"><span class="navnum">06</span><span>Funzioni e passaggio dei parametri</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m07" data-nav="m07"><span class="navnum">07</span><span>Ricorsione: ridurre il problema</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m08" data-nav="m08"><span class="navnum">08</span><span>Array: dimensione, indici e scansioni</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m09" data-nav="m09"><span class="navnum">09</span><span>Ricerca, ordinamenti e costo degli algoritmi</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m10" data-nav="m10"><span class="navnum">10</span><span>Matrici: righe, colonne e tipi</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m11" data-nav="m11"><span class="navnum">11</span><span>Stringhe C: caratteri più terminatore</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m12" data-nav="m12"><span class="navnum">12</span><span>File di testo, stream e argomenti del main</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m13" data-nav="m13"><span class="navnum">13</span><span>Memoria dinamica e proprietà dei dati</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m14" data-nav="m14"><span class="navnum">14</span><span>Struct e array di record</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m15" data-nav="m15"><span class="navnum">15</span><span>Scope, durata e programmi su più file</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m16" data-nav="m16"><span class="navnum">16</span><span>Liste concatenate: modificare i collegamenti</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m17" data-nav="m17"><span class="navnum">17</span><span>ADT, pile e code</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m18" data-nav="m18"><span class="navnum">18</span><span>Alberi binari e alberi di ricerca</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m19" data-nav="m19"><span class="navnum">19</span><span>Verso l’esame: combinare gli strumenti</span><span class="navstatus" aria-hidden="true"></span></a><a href="#m20" data-nav="m20"><span class="navnum">20</span><span>Mappa delle fonti e copertura</span><span class="navstatus" aria-hidden="true"></span></a></nav><div class="sidetools"><button id="theme" type="button">Tema scuro</button><button id="print" type="button">Stampa / PDF</button><button id="reset" type="button">Azzera</button></div><p class="storage-note">I progressi restano in questo browser. Le spunte indicano le verifiche che hai svolto, non una valutazione automatica.</p></aside><div class="mobilebar"><button id="menu" type="button" aria-expanded="false">Indice</button><span id="mobilecount">0 di 19 completati</span></div><main><div class="maininner"><header class="hero"><div class="eyebrow">Alessandro / a.a. 2026–2027</div><h1>Capire il codice.<span>Un passo alla volta.</span></h1><p>Il tuo corso di Programmazione 1, riorganizzato per studiare: concetti, esempi, esercizi della tua repo e verifiche da affrontare in autonomia.</p><div class="metrics"><div><strong>19</strong><span>moduli di studio</span></div><div><strong>13</strong><span>fascicoli di teoria</span></div><div><strong>C++</strong><span>imperativo, come nel corso</span></div></div></header><div class="scope"><details><summary>Fonti consultate e limiti della guida · 15 dicembre 2026</summary><h1>Programmazione 1 — Guida di studio graduale</h1>
+<p><strong>Alessandro · Informatica, UniTrento · Roveri · a.a. 2026/2027</strong><br />
+Materiali consultati il <strong>15 dicembre 2026</strong>. Repository alla revisione <code>4cd2e4abff85965a28b25a3a333cd97490a52a4c</code> del 10 dicembre.</p>
+<p>Questa dispensa unisce i <strong>13 fascicoli di teoria, capitoli 00–12</strong>, i laboratori ufficiali 13, 20, 21 e 22, i due archivi di esempi di dicembre e i <strong>72 sorgenti/header</strong> della tua repo. Le spiegazioni e gli esempi didattici sono rielaborazioni originali. I video non sono stati visionati: la copertura si riferisce ai materiali scritti consultati, non a eventuali aggiunte dette soltanto a lezione. Non tutti i laboratori di Moodle sono stati scaricati; quelli non letti singolarmente sono richiamati soltanto quando il loro argomento è confermato dai materiali letti.</p>
+<p>Il corso usa un sottoinsieme <strong>imperativo del C++</strong>. Il percorso qui resta su funzioni, array, stringhe <code>char[]</code>, puntatori e strutture; gli aspetti avanzati della programmazione a oggetti non sono il centro del corso.</p></details></div><p class="readinghint">Parti dal metodo, poi affronta un modulo alla volta. Segna il completamento soltanto dopo la verifica autonoma. Cerca un termine con il campo nell’indice o con il tasto /.</p><p id="empty" class="empty" hidden>Nessuna sezione corrisponde alla ricerca. Prova un termine più breve o cancella il filtro.</p><section class="chapter" id="m00" data-search><div class="chapter-kicker">Metodo</div><h2>Come usare il percorso</h2><p>Ogni modulo contiene ciò che devi capire, un esempio o uno schema operativo, esercizi e un criterio per proseguire. L’ordine è didattico: alcune nozioni vengono riprese quando hai gli strumenti per applicarle.</p>
+<p>Per ogni argomento:</p>
+<ol>
+<li>Leggi la spiegazione e prevedi a mano il comportamento dell’esempio.</li>
+<li>Scrivi un piccolo programma da zero, senza copiare.</li>
+<li>Esegui almeno un caso normale, uno al limite e uno che può fallire.</li>
+<li>Rifai un esercizio della repo; apri la vecchia soluzione soltanto dopo il tentativo.</li>
+<li>Affronta la verifica autonoma. Se ti blocchi, torna al concetto preciso che manca.</li>
+</ol>
+<p><strong>Non confondere riconoscere una soluzione con saperla produrre.</strong> Puoi procedere quando sai spiegare il perché del codice, scriverne una variante e controllarne i casi limite. Un criterio pratico: due esercizi consecutivi senza consultare la soluzione, seguiti da una breve spiegazione a voce.</p>
+<table>
+<thead>
+<tr>
+<th>Tappa</th>
+<th>Moduli</th>
+<th>Risultato concreto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fondamenta</td>
+<td>01–04</td>
+<td>Traduci un problema semplice in un programma con input, scelte e cicli</td>
+</tr>
+<tr>
+<td>Funzioni e memoria</td>
+<td>05–07</td>
+<td>Scegli come passare i parametri e costruisci una ricorsione terminante</td>
+</tr>
+<tr>
+<td>Sequenze e algoritmi</td>
+<td>08–12</td>
+<td>Elabori array, matrici, stringhe e file</td>
+</tr>
+<tr>
+<td>Dati composti</td>
+<td>13–16</td>
+<td>Gestisci memoria dinamica, record, moduli e liste</td>
+</tr>
+<tr>
+<td>Strutture astratte</td>
+<td>17–18</td>
+<td>Usi e realizzi pile, code e alberi</td>
+</tr>
+<tr>
+<td>Preparazione pratica</td>
+<td>19</td>
+<td>Risolvi problemi combinati rispettando una specifica</td>
+</tr>
+</tbody>
+</table>
+<p>Per esercitarti insieme in chat puoi usare: <strong>«Modulo 07, livello base: un esercizio alla volta, senza anticipare la soluzione»</strong>. Poi passa a intermedio, avanzato, trabocchetti e livello esame. Le verifiche di questa guida sono consegne: non contengono le soluzioni.</p></section><section class="chapter" id="m01" data-search><div class="chapter-kicker">Modulo 01</div><h2>Dal problema all’eseguibile</h2><p>Un <strong>algoritmo</strong> è un procedimento preciso ed eseguibile che, per gli input ammessi, risolve il problema e termina. Prima del C++ devi stabilire input, output e passi del procedimento.</p>
+<p>La catena di sviluppo è: scrivi il sorgente, compili le unità sorgenti, colleghi il risultato con il linker, esegui il programma. Il compilatore controlla sintassi e tipi; non può garantire che il risultato corrisponda alla consegna.</p>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int secondi = 0;
+    cout &lt;&lt; &quot;Secondi trascorsi: &quot;;
+    if (!(cin &gt;&gt; secondi)) return 1;
+    cout &lt;&lt; secondi / 60 &lt;&lt; &quot; minuti interi\n&quot;;
+    return 0;
+}
+</code></pre>
+<p><code>#include</code> rende disponibili dichiarazioni; <code>main</code> è il punto d’ingresso; <code>return 0</code> segnala normalmente successo. <code>cin &gt;&gt; x</code> estrae dati, <code>cout &lt;&lt; x</code> li scrive. <code>cerr</code> è lo stream degli errori. <code>\n</code> va a capo; <code>endl</code> va a capo e forza anche lo svuotamento del buffer di output.</p>
+<p>Nel terminale Linux usato dal corso:</p>
+<pre><code class="language-bash">g++ -std=c++17 -Wall -Wextra -pedantic programma.cc -o programma
+./programma
+</code></pre>
+<p>Qui C++17 è una scelta per controllare la portabilità degli esempi, non una nuova prescrizione sull’esame. Usa lo standard eventualmente richiesto dal docente.</p>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Quando emerge</th>
+<th>Esempio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sintassi/tipi</td>
+<td>Compilazione</td>
+<td>Nome non dichiarato o parentesi mancante</td>
+</tr>
+<tr>
+<td>Collegamento</td>
+<td>Linking</td>
+<td>Funzione dichiarata e chiamata, ma definizione non collegata</td>
+</tr>
+<tr>
+<td>Esecuzione</td>
+<td>Runtime</td>
+<td>Accesso a memoria non valida</td>
+</tr>
+<tr>
+<td>Logica</td>
+<td>Risultati/test</td>
+<td>Media calcolata con la formula sbagliata</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Esercizi.</strong> Base: leggi due interi e stampa somma e prodotto. Intermedio: descrivi prima a parole come convertire secondi in ore/minuti/secondi. Verifica autonoma: scrivi la conversione e prova 0, 59, 60, 3599 e 3600.</p>
+<p><strong>Passa oltre se</strong> distingui sorgente ed eseguibile e sai interpretare il primo errore utile del compilatore.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1461720">teoria 01</a>; repo: <code>22-09-26/esempio.cc</code>, <code>streamInOut.cpp</code>, <code>24-09-26/esercizioSecDaMezzanotte.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m01"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m02" data-search><div class="chapter-kicker">Modulo 02</div><h2>Tipi, valori e rappresentazione dei numeri</h2><p>Una variabile ha un nome, un tipo, una posizione in memoria e un valore. Il tipo stabilisce quali valori e operazioni sono rappresentabili.</p>
+<pre><code class="language-cpp">int numero = 7;
+double media = 0.0;
+char lettera = 'A';
+bool trovato = false;
+const int CAPACITA = 100;
+enum Esito { errore, successo };
+</code></pre>
+<p>Le variabili locali numeriche non inizializzate non ricevono automaticamente un valore utile: inizializzale prima di leggerle. <code>sizeof(tipo)</code> restituisce la dimensione in byte; non assumere che tutti i computer usino le stesse dimensioni per <code>int</code> o <code>long</code>. In C++, <code>sizeof(char)</code> vale 1; sui sistemi usuali un byte ha 8 bit.</p>
+<p><code>const</code> impedisce modifiche attraverso quel nome. Una costante può anche essere inizializzata a runtime; per la dimensione di un array locale standard serve però un’espressione costante valutabile in compilazione. Questa distinzione evita di trattare ogni <code>const</code> come una dimensione valida.</p>
+<h3>Divisioni e conversioni</h3>
+<pre><code class="language-cpp">double a = 7 / 3;          // 2.0: la divisione avviene fra interi
+double b = double(7) / 3;  // circa 2.33333
+int c = int(-3.9);         // -3: troncamento verso zero
+</code></pre>
+<p>Conta il tipo degli <strong>operandi dell’operazione</strong>, non soltanto quello della destinazione. Convertire dopo una divisione intera non recupera i decimali già persi.</p>
+<h3>Interi e basi</h3>
+<p>Una sequenza di cifre in base <code>b</code> rappresenta la somma delle cifre moltiplicate per le potenze di <code>b</code>. Per esempio <code>1101</code> in base 2 vale <code>8 + 4 + 0 + 1 = 13</code>.</p>
+<ul>
+<li>Da decimale a base <code>b</code>: dividi ripetutamente per <code>b</code>, raccogli i resti e leggili in ordine inverso. Tratta lo zero separatamente.</li>
+<li>Da base <code>b</code> a decimale, da sinistra: aggiorna <code>valore = valore * b + cifra</code>.</li>
+<li>Su <code>k</code> bit, un intero senza segno rappresenta da 0 a <code>2^k − 1</code>.</li>
+<li>In complemento a due, l’intervallo con segno è da <code>−2^(k−1)</code> a <code>2^(k−1) − 1</code>.</li>
+<li>Per codificare un negativo su un numero fissato di bit: rappresenta il positivo, inverti i bit e aggiungi 1.</li>
+</ul>
+<p>Su 8 bit, 9 è <code>00001001</code>; −9 in complemento a due è <code>11110111</code>. Nel modello segno e valore, invece, −9 è <code>10001001</code>: le codifiche non vanno confuse.</p>
+<p><strong>Overflow:</strong> il fatto che l’hardware usi bit non rende lecito ogni conto C++. L’overflow di interi con segno è comportamento indefinito; quello degli unsigned segue l’aritmetica modulo <code>2^k</code>. Non affidarti a un presunto ritorno automatico a valori negativi degli <code>int</code>.</p>
+<h3>Virgola mobile</h3>
+<p><code>float</code> e <code>double</code> rappresentano un insieme finito di valori: molti decimali sono approssimati. Nel formato IEEE 754 binary32 ci sono 1 bit di segno, 8 di esponente e 23 di frazione; binary64 usa 1, 11 e 52. Per un valore normale binary32:</p>
+<p><code>valore = (−1)^segno × (1 + frazione) × 2^(esponente − 127)</code>.</p>
+<p>Esempio: <code>−10.75 = −1010.11₂ = −1.01011₂ × 2^3</code>. Segno 1; esponente memorizzato <code>130 = 10000010₂</code>; frazione <code>01011</code> seguita da zeri. Il bit iniziale 1 non è scritto nella frazione. Zeri, subnormali, infiniti e NaN hanno regole particolari.</p>
+<p>Per confronti su risultati approssimati si può usare una tolleranza, per esempio <code>abs(a-b) &lt; EPS</code>, con <code>&lt;cmath&gt;</code>. La tolleranza va scelta rispetto alla scala del problema; non significa che <code>==</code> sia sempre vietato su qualsiasi <code>double</code>.</p>
+<p><strong>Esercizi.</strong> Base: prevedi i valori delle tre assegnazioni sopra. Intermedio: converti 45 in binario e −13 in complemento a due su 8 bit. Verifica autonoma: converti <code>3.5</code> in binario con virgola e costruisci segno, esponente e frazione del suo binary32.</p>
+<p><strong>Passa oltre se</strong> sai spiegare perché <code>double x = 1/2</code> vale zero e perché una conversione può perdere informazione.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1467437">teoria 02</a>; repo: <code>22-09-26/opMatematicheBool.cc</code>, <code>24-09-26/esempio.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m02"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m03" data-search><div class="chapter-kicker">Modulo 03</div><h2>Operatori, caratteri e logica booleana</h2><p><code>=</code> assegna; <code>==</code> confronta. <code>%</code> calcola il resto di una divisione intera. <code>^</code> è XOR bit a bit, non elevamento a potenza: per il quadrato di un numero usa <code>x*x</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Operatori</th>
+<th>Significato</th>
+<th>Attenzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>+ - * / %</code></td>
+<td>Aritmetica</td>
+<td>Divisione per zero e limiti del tipo</td>
+</tr>
+<tr>
+<td><code>&lt; &lt;= &gt; &gt;= == !=</code></td>
+<td>Confronti</td>
+<td><code>a &lt; x &lt; b</code> non esprime un intervallo</td>
+</tr>
+<tr>
+<td><code>! &amp;&amp; \|\|</code></td>
+<td>NOT, AND, OR logici</td>
+<td><code>&amp;&amp;</code> e <code>\|\|</code> fanno cortocircuito</td>
+</tr>
+<tr>
+<td><code>&amp; \| ^ ~ &lt;&lt; &gt;&gt;</code></td>
+<td>Operazioni sui bit</td>
+<td>Non confonderle con gli operatori logici</td>
+</tr>
+<tr>
+<td><code>+= -= *= /= %=</code></td>
+<td>Aggiornamento</td>
+<td><code>x += y</code> aggiorna <code>x</code></td>
+</tr>
+<tr>
+<td><code>++ --</code></td>
+<td>Incremento/decremento</td>
+<td>Prefisso e postfisso restituiscono valori diversi</td>
+</tr>
+</tbody>
+</table>
+<p>Il significato di un simbolo dipende dal contesto: <code>cout &lt;&lt; x</code> è output; <code>u &lt;&lt; 1</code> fra interi è uno shift. <code>&amp;x</code> è l’indirizzo di <code>x</code>, mentre <code>a &amp; b</code> è AND bit a bit.</p>
+<pre><code class="language-cpp">int x = 4;
+int a = ++x;  // x=5, a=5
+int b = x++;  // b=5, x=6
+</code></pre>
+<p>Per le priorità: usa parentesi quando aiutano. Non costruire espressioni che dipendono da più incrementi dello stesso oggetto e da un ordine di valutazione non garantito.</p>
+<p><strong>Cortocircuito:</strong> in <code>i &lt; n &amp;&amp; v[i] == 0</code>, l’accesso all’array viene valutato soltanto se <code>i &lt; n</code>. Mettere il controllo del limite a sinistra ha uno scopo concreto.</p>
+<p>Gli interi zero sono falsi nelle condizioni; quelli diversi da zero sono veri. Gli operatori logici producono risultati booleani. <code>&amp;&amp;</code> richiede entrambe le condizioni, <code>||</code> almeno una. Le leggi di De Morgan aiutano a negare condizioni: <code>!(A &amp;&amp; B)</code> equivale a <code>!A || !B</code>.</p>
+<p>Un <code>char</code> è un carattere, non una stringa. <code>'7'</code> è diverso dall’intero <code>7</code>; <code>c-'0'</code> converte una cifra in valore numerico dopo aver verificato <code>c &gt;= '0' &amp;&amp; c &lt;= '9'</code>. Negli esercizi con la codifica ASCII usuale puoi riconoscere le lettere con due intervalli separati:</p>
+<pre><code class="language-cpp">bool lettera = (c &gt;= 'A' &amp;&amp; c &lt;= 'Z') ||
+               (c &gt;= 'a' &amp;&amp; c &lt;= 'z');
+</code></pre>
+<p>L’intervallo unico da <code>'A'</code> a <code>'z'</code> include anche punteggiatura. Evita numeri come 65 e 97 quando puoi usare <code>'A'</code> e <code>'a'</code>. Le operazioni aritmetiche sulle lettere seguono l’assunzione di codifica usata dal corso; la consecutività delle lettere non è una garanzia universale di ogni codifica C++.</p>
+<p><strong>Esercizi.</strong> Base: costruisci la tabella di verità di <code>&amp;&amp;</code> e <code>||</code>. Intermedio: scrivi «x fuori da [a,b]» e la sua negazione. Verifica autonoma: realizza una conversione maiuscola/minuscola che riconosca anche input non alfabetici, senza classificare <code>[</code> come lettera.</p>
+<p><strong>Passa oltre se</strong> distingui logica e operazioni sui bit e sai leggere un’espressione senza confondere assegnazione e confronto.</p>
+<p><strong>Collegamenti:</strong> teoria 02; repo: <code>29-09-26/esempio.cc</code>, <code>24-09-26/operatori.cc</code>, <code>24-09-26/esercizio.cc</code> (contiene errori: vedi modulo 19).</p><div class="completebar"><label><input type="checkbox" data-complete="m03"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m04" data-search><div class="chapter-kicker">Modulo 04</div><h2>Condizioni e cicli: controllare il flusso</h2><p><code>if/else</code> sceglie un ramo; <code>switch</code> seleziona un caso in base a un valore integrale o enumerativo. In uno <code>switch</code>, omettere <code>break</code> può far eseguire anche i casi successivi. L’operatore ternario restituisce un valore: <code>massimo = (a&gt;b) ? a : b</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Costrutto</th>
+<th>Quando è naturale</th>
+<th>Può eseguire zero volte?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>while</code></td>
+<td>Ripeti finché vale una condizione</td>
+<td>Sì</td>
+</tr>
+<tr>
+<td><code>do … while</code></td>
+<td>Fai una prima azione, poi decidi se ripetere</td>
+<td>No</td>
+</tr>
+<tr>
+<td><code>for</code></td>
+<td>Visita una sequenza con inizializzazione e aggiornamento</td>
+<td>Sì</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-cpp">int somma = 0;
+for (int i = 1; i &lt;= n; ++i) {
+    somma += i;
+}
+</code></pre>
+<p>Per progettare un ciclo chiediti: <strong>cosa varia, cosa resta vero, cosa lo farà terminare?</strong> Nell’esempio, dopo l’iterazione <code>i</code>, <code>somma</code> contiene la somma da 1 a <code>i</code>. Questo è un invariante utile a capire la correttezza, non una formula da memorizzare senza verificarla.</p>
+<p><code>break</code> termina il ciclo o lo switch più interno; <code>continue</code> passa alla prossima iterazione; <code>return</code> termina tutta la funzione. In un <code>for</code>, <code>continue</code> porta comunque all’aggiornamento; in un <code>while</code> puoi saltare per errore l’aggiornamento e creare un ciclo infinito.</p>
+<p><strong>Schemi da riconoscere:</strong> contatore (<code>quanti?</code>), accumulatore (<code>somma/prodotto?</code>), ricerca (<code>esiste?</code>), massimo/minimo (<code>migliore finora?</code>), cifre (<code>n%10</code> e <code>n/10</code>), cicli annidati (<code>per ogni riga, per ogni colonna</code>). Una sentinella conclude la lettura senza far parte dei dati.</p>
+<p>Per input numerico errato, validare soltanto l’intervallo non basta. Devi controllare l’estrazione. Per recuperare lo stream, se la consegna lo richiede:</p>
+<pre><code class="language-cpp">if (!(cin &gt;&gt; n)) {
+    cin.clear();
+    cin.ignore(10000, '\n');
+}
+</code></pre>
+<p>Questo è uno schema introduttivo con limite esplicito; non risolve qualsiasi linea arbitrariamente lunga. In caso di EOF può essere corretto terminare, invece di richiedere input all’infinito.</p>
+<p><strong>Esercizi.</strong> Base: somma i numeri da 1 a <code>n</code>. Intermedio: conta le cifre di un intero non negativo, incluso 0. Verifica autonoma: controlla se <code>n</code> è primo, gestendo subito <code>n&lt;2</code>; prova 0, 1, 2, 4, 17. Per evitare <code>d*d</code> troppo grande puoi usare <code>d &lt;= n/d</code> con <code>d&gt;0</code>.</p>
+<p><strong>Passa oltre se</strong> sai spiegare e tracciare il ciclo, non solo ottenere l’output su un esempio.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1472318">teoria 03</a>; repo: <code>6-10-26/</code>, <code>8-10-26/</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m04"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m05" data-search><div class="chapter-kicker">Modulo 05</div><h2>Riferimenti, puntatori e indirizzi</h2><p>Un riferimento dà un altro nome a un oggetto; un puntatore contiene un indirizzo. Sono strumenti diversi, anche quando permettono entrambi di modificare lo stesso dato.</p>
+<pre><code class="language-cpp">int x = 10;
+int&amp; r = x;
+int* p = &amp;x;
+r = 20;       // cambia x
+*p = 30;      // cambia ancora x
+p = nullptr; // ora p non punta a x; x resta 30
+</code></pre>
+<p><code>&amp;x</code> ottiene l’indirizzo; <code>*p</code> accede all’oggetto puntato. Non dereferenziare un puntatore nullo, non inizializzato o rivolto a un oggetto già distrutto. Un riferimento va inizializzato e non può essere successivamente ricollegato a un altro oggetto mediante un’assegnazione ordinaria.</p>
+<table>
+<thead>
+<tr>
+<th>Dichiarazione</th>
+<th>Che cosa puoi cambiare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>int* p</code></td>
+<td>Indirizzo contenuto e intero puntato</td>
+</tr>
+<tr>
+<td><code>const int* p</code></td>
+<td>Indirizzo, ma non l’intero tramite <code>p</code></td>
+</tr>
+<tr>
+<td><code>int* const p = &amp;x</code></td>
+<td>Intero puntato, ma non indirizzo</td>
+</tr>
+<tr>
+<td><code>const int* const p = &amp;x</code></td>
+<td>Nessuno dei due tramite <code>p</code></td>
+</tr>
+<tr>
+<td><code>int** pp</code></td>
+<td>Puntatore a un puntatore a intero</td>
+</tr>
+</tbody>
+</table>
+<p><code>void*</code> può contenere l’indirizzo di un oggetto senza specificarne il tipo, ma non si dereferenzia direttamente come un <code>int*</code>. Nel corso basta comprenderne il ruolo; non serve usarlo quando conosci il tipo del dato.</p>
+<p><strong>Aritmetica dei puntatori:</strong> se <code>p</code> punta a un elemento di un array di <code>int</code>, <code>p+1</code> passa all’elemento successivo, non al byte successivo. <code>p[i]</code> equivale a <code>*(p+i)</code>. Puoi formare il puntatore subito dopo l’ultimo elemento, ma non dereferenziarlo. Le operazioni devono restare nei limiti previsti per lo stesso array.</p>
+<p><code>*p++</code> significa <code>*(p++)</code>: avanza il puntatore; <code>(*p)++</code> incrementa l’oggetto puntato. Scrivi parentesi quando la distinzione è importante.</p>
+<p><strong>Esercizi.</strong> Base: traccia i valori dell’esempio. Intermedio: usa due puntatori per modificare due variabili. Verifica autonoma: spiega la differenza tra <code>p=q</code> e <code>*p=*q</code>, mostrando cosa cambia se entrambi inizialmente puntano a interi diversi.</p>
+<p><strong>Passa oltre se</strong> in ogni riga sai distinguere indirizzo, puntatore e valore puntato.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1476880">teoria 04</a>.</p><div class="completebar"><label><input type="checkbox" data-complete="m05"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m06" data-search><div class="chapter-kicker">Modulo 06</div><h2>Funzioni e passaggio dei parametri</h2><p>Una funzione ha un contratto: cosa richiede, cosa restituisce e quali dati può cambiare. Separare input, elaborazione e stampa facilita il ragionamento e il riuso.</p>
+<pre><code class="language-cpp">int massimo(int a, int b); // dichiarazione
+
+int massimo(int a, int b) { // definizione
+    return (a &gt; b) ? a : b;
+}
+</code></pre>
+<p>Il prototipo va reso visibile prima della chiamata. Una funzione <code>void</code> non restituisce un valore. Il <code>return</code> termina la funzione, anche se si trova dentro un ciclo. Una funzione che deve restituire un valore deve farlo su tutti i percorsi effettivamente raggiungibili.</p>
+<table>
+<thead>
+<tr>
+<th>Parametro</th>
+<th>Chiamata tipica</th>
+<th>Effetto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>int x</code></td>
+<td><code>f(a)</code></td>
+<td>Riceve una copia</td>
+</tr>
+<tr>
+<td><code>int&amp; x</code></td>
+<td><code>f(a)</code></td>
+<td>Può modificare <code>a</code></td>
+</tr>
+<tr>
+<td><code>const int&amp; x</code></td>
+<td><code>f(a)</code></td>
+<td>Legge senza copiare l’intero oggetto</td>
+</tr>
+<tr>
+<td><code>int* p</code></td>
+<td><code>f(&amp;a)</code></td>
+<td>Riceve una copia dell’indirizzo; può modificare <code>a</code> tramite <code>*p</code></td>
+</tr>
+<tr>
+<td><code>int*&amp; p</code></td>
+<td><code>f(p)</code></td>
+<td>Può cambiare anche il puntatore del chiamante</td>
+</tr>
+</tbody>
+</table>
+<p>Il passaggio per puntatore resta un passaggio <strong>per valore del puntatore</strong>. È il dato raggiunto tramite l’indirizzo a essere condiviso. Se assegni un nuovo indirizzo al parametro <code>int* p</code>, il puntatore del chiamante non cambia: per cambiarlo serve, per esempio, <code>int*&amp;</code>.</p>
+<pre><code class="language-cpp">void scambia(int&amp; a, int&amp; b) {
+    int temporaneo = a;
+    a = b;
+    b = temporaneo;
+}
+</code></pre>
+<p>Evita di restituire riferimenti o puntatori a variabili locali automatiche: alla fine della chiamata quegli oggetti non esistono più. Una funzione può invece restituire il valore di una variabile locale, perché il valore viene trasferito al chiamante.</p>
+<p><strong>Overloading:</strong> stesso nome con liste di parametri differenti; non basta cambiare solo il tipo di ritorno. <strong>Parametri di default:</strong> stanno in fondo alla lista e permettono di omettere gli ultimi argomenti. <strong>Aliasing:</strong> due parametri per riferimento/puntatore possono riferirsi allo stesso oggetto; consideralo se il codice ne dipende.</p>
+<p><strong>Esercizi.</strong> Base: massimo di due interi come funzione. Intermedio: quoziente come risultato e resto come parametro di uscita, con un contratto esplicito su divisore e segni. Verifica autonoma: rifai <code>alloSportello.cc</code>, dove importo è per valore, saldo per riferimento e totale commissioni per puntatore; un prelievo rifiutato non deve modificare gli ultimi due.</p>
+<p><strong>Passa oltre se</strong> sai scegliere il passaggio dei parametri a partire dagli effetti richiesti, non per tentativi.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1479654">teoria 05</a>; repo: <code>20-10-26/divisione.cc</code>, <code>maggiorante.cc</code>, <code>alloSportello.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m06"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m07" data-search><div class="chapter-kicker">Modulo 07</div><h2>Ricorsione: ridurre il problema</h2><p>Una funzione ricorsiva risolve un problema richiamando se stessa su un caso più piccolo. Servono un <strong>caso base</strong>, un <strong>passo ricorsivo</strong> e una misura che si avvicini al caso base.</p>
+<pre><code class="language-cpp">// Precondizione: n &gt;= 0.
+int sommaCifre(int n) {
+    if (n &lt; 10) return n;
+    return n % 10 + sommaCifre(n / 10);
+}
+</code></pre>
+<p>Per <code>472</code>, la funzione chiede la somma delle cifre di <code>47</code> e aggiunge 2; poi chiede quella di <code>4</code> e aggiunge 7; il caso base restituisce 4. In risalita si calcolano 11 e poi 13.</p>
+<p>Ogni chiamata conserva i propri parametri e variabili locali in un record di attivazione, rappresentato nel modello del corso sullo stack. Con profondità <code>n</code>, lo spazio può crescere linearmente anche se ogni chiamata contiene poche variabili.</p>
+<p><strong>Il punto in cui fai un’azione cambia l’ordine.</strong> Stampare prima della chiamata ricorsiva visita nella discesa; stampare dopo visita nella risalita. La stampa di una lista al contrario sfrutta questo fatto senza invertire i collegamenti della lista.</p>
+<p>Una funzione <strong>wrapper</strong> prepara i parametri per una funzione ausiliaria ricorsiva, per esempio un indice iniziale. Una ricorsione <strong>in coda</strong> lascia come ultima operazione la chiamata ricorsiva. Può essere trasformata in iterazione; non assumere che il C++ ottimizzi sempre automaticamente lo stack.</p>
+<p>Problemi da saper impostare: fattoriale, potenza con esponente non negativo, MCD di Euclide, cifre, visita di array/liste/alberi. Per il MCD con numeri non negativi: se <code>b==0</code>, restituisci <code>a</code>; altrimenti calcola il MCD di <code>b</code> e <code>a%b</code>. Il caso <code>(0,0)</code> richiede una convenzione esplicita nella specifica.</p>
+<p>Non ricomputare più volte lo stesso problema senza motivo: il Fibonacci ricorsivo elementare con due chiamate ripete molti sottoproblemi e ha tempo esponenziale. La versione iterativa a due accumulatori è lineare.</p>
+<p><strong>Esercizi.</strong> Base: somma delle cifre. Intermedio: potenza e MCD, tracciando almeno tre chiamate. Verifica autonoma: stampa il binario di un intero non negativo; il caso 0 deve terminare e stampare <code>0</code>. Poi realizza il conteggio di una cifra senza contare uno zero aggiuntivo alla fine della ricorsione.</p>
+<p><strong>Passa oltre se</strong> sai motivare la terminazione e prevedere discesa e risalita su carta.</p>
+<p><strong>Collegamenti:</strong> teoria 05; repo: <code>22-10-26/</code>, <code>27-10-26/</code>, <code>10-12-26/es1.cc</code>, <code>es2.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m07"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m08" data-search><div class="chapter-kicker">Modulo 08</div><h2>Array: dimensione, indici e scansioni</h2><p>Un array contiene elementi dello stesso tipo in posizioni contigue. Gli indici validi sono da 0 a <code>n-1</code>.</p>
+<pre><code class="language-cpp">int valori[5] = {4, 1, 8, 2, 6};
+int zeri[5] = {}; // tutti zero
+</code></pre>
+<p>Un array locale di dimensione fissa senza inizializzatore non inizializza automaticamente tutti i suoi interi a zero. Inoltre, <code>a=b</code> non copia un array C e <code>a==b</code> non confronta elemento per elemento.</p>
+<pre><code class="language-cpp">int cerca(const int v[], int n, int x) {
+    for (int i = 0; i &lt; n; ++i) {
+        if (v[i] == x) return i;
+    }
+    return -1;
+}
+</code></pre>
+<p>Nei parametri di funzione, <code>int v[]</code> viene adattato a <code>int*</code>: la dimensione va passata separatamente e cambiare <code>v[i]</code> cambia l’array originale. <code>const int v[]</code> impedisce la modifica degli elementi attraverso quel parametro.</p>
+<p><strong>Un array non è un puntatore:</strong> in molte espressioni viene convertito in un puntatore al primo elemento. Per un vero array locale <code>sizeof(v)/sizeof(v[0])</code> può ricavare il numero di elementi; dentro una funzione con parametro <code>int v[]</code>, <code>sizeof(v)</code> misura invece il puntatore.</p>
+<p><strong>Dimensione fisica e logica:</strong> se hai <code>int v[100]</code> e 12 elementi significativi, la capacità è 100, la dimensione logica è 12. Inserire richiede spazio disponibile; cancellare può richiedere uno spostamento e la diminuzione della dimensione logica.</p>
+<p>Per invertire un array scambia <code>v[i]</code> con <code>v[n-1-i]</code> fino a metà. Per media/minimo/massimo, specifica cosa succede con <code>n==0</code>; non leggere <code>v[0]</code> se non esiste. Per la media, converti prima della divisione.</p>
+<p><strong>Esercizi.</strong> Base: somma e conteggio dei pari. Intermedio: minimo, massimo e media con un’unica scansione. Verifica autonoma: inverti in-place un array e prova dimensioni 0, 1, 2 e 5. Poi elimina tutte le occorrenze di un valore mantenendo l’ordine degli altri.</p>
+<p><strong>Passa oltre se</strong> sai scrivere i limiti del ciclo e spiegare cosa contiene la dimensione logica.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1482884">teoria 06</a>; repo: <code>29-10-26/array.cc</code>, <code>es2.cc</code>, <code>es3.cc</code>, <code>es4.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m08"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m09" data-search><div class="chapter-kicker">Modulo 09</div><h2>Ricerca, ordinamenti e costo degli algoritmi</h2><p>Una scansione lineare può cercare in qualsiasi array. La <strong>ricerca binaria</strong> richiede un array ordinato secondo il criterio usato nei confronti: confronta il centro e scarta metà dell’intervallo a ogni passo.</p>
+<pre><code class="language-cpp">int ricercaBinaria(const int v[], int n, int x) {
+    int sinistra = 0, destra = n - 1;
+    while (sinistra &lt;= destra) {
+        int centro = sinistra + (destra - sinistra) / 2;
+        if (v[centro] == x) return centro;
+        if (v[centro] &lt; x) sinistra = centro + 1;
+        else destra = centro - 1;
+    }
+    return -1;
+}
+</code></pre>
+<p>Qui l’intervallo è <strong>chiuso</strong>. Non mischiarlo con una versione a estremo destro escluso. Con duplicati, questa funzione restituisce una posizione trovata, non necessariamente la prima.</p>
+<p>La notazione <code>O(...)</code> descrive come cresce un limite sul costo con la dimensione del problema. Non è un numero esatto di secondi. Conta anche se stai parlando di caso migliore, medio o peggiore.</p>
+<table>
+<thead>
+<tr>
+<th>Algoritmo</th>
+<th>Idea da capire</th>
+<th>Costo da ricordare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ricerca lineare</td>
+<td>Visita in sequenza</td>
+<td>O(n) nel caso peggiore</td>
+</tr>
+<tr>
+<td>Ricerca binaria</td>
+<td>Dimezza un intervallo ordinato</td>
+<td>O(log n) nel caso peggiore</td>
+</tr>
+<tr>
+<td>Selection sort</td>
+<td>Scegli il minimo della parte restante e portalo davanti</td>
+<td>O(n²) confronti</td>
+</tr>
+<tr>
+<td>Insertion sort</td>
+<td>Inserisci il prossimo valore nella parte già ordinata</td>
+<td>O(n²) peggiore; O(n) su array già ordinato nella versione usuale</td>
+</tr>
+<tr>
+<td>Bubble sort</td>
+<td>Scambia vicini fuori ordine</td>
+<td>O(n²) peggiore; O(n) migliore con arresto se non avvengono scambi</td>
+</tr>
+<tr>
+<td>Quicksort</td>
+<td>Partiziona rispetto a un pivot e ordina i sottoproblemi</td>
+<td>O(n log n) medio; O(n²) peggiore</td>
+</tr>
+<tr>
+<td>Shell sort</td>
+<td>Insertion sort su elementi distanti, con gap fino a 1</td>
+<td>Dipende dalla sequenza dei gap; le slide riportano O(n^(3/2)) per la proposta</td>
+</tr>
+<tr>
+<td>Merge sort</td>
+<td>Dividi, ordina e fondi due parti ordinate</td>
+<td>O(n log n); nelle slide è proposto come esercizio aggiuntivo</td>
+</tr>
+<tr>
+<td>Fusione di array ordinati</td>
+<td>Avanza un indice per ciascun array</td>
+<td>O(n+m)</td>
+</tr>
+</tbody>
+</table>
+<p>Per selection sort, dopo il passo <code>i</code>, le posizioni fino a <code>i</code> contengono i valori più piccoli nell’ordine corretto. Per insertion sort, prima del passo <code>i</code>, il prefisso che precede <code>i</code> è già ordinato. Per bubble sort crescente, una passata completa porta un massimo alla fine della parte ancora da ordinare.</p>
+<p>In quicksort devi conoscere la convenzione di partizionamento usata: alcune varianti mettono il pivot nella posizione definitiva, altre restituiscono un confine. Da questa scelta dipendono gli intervalli delle chiamate ricorsive. Non combinare il codice di una variante con i limiti di un’altra.</p>
+<p>Per fondere due array ordinati, confronta i due elementi correnti, copia il minore e avanza il relativo indice; alla fine copia il residuo. Se preservi entrambe le occorrenze, un valore presente in entrambi resta duplicato: fusione non significa unione insiemistica.</p>
+<p><strong>Esercizi.</strong> Base: ricerca lineare. Intermedio: selection e bubble sort con stampa dopo ogni passata. Verifica autonoma: ricerca binaria su array vuoto, singleton, valore assente, primo e ultimo elemento; poi fondi due array ordinati. Avanzato: traccia una partizione quicksort e implementa insertion sort senza copiare il codice.</p>
+<p><strong>Passa oltre se</strong> sai giustificare la precondizione della ricerca binaria e il progresso di ogni ordinamento.</p>
+<p><strong>Collegamenti:</strong> teoria 06; <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1486990">laboratorio 13</a>. Nella revisione della tua repo consultata non c’è una cartella dedicata a questo laboratorio.</p><div class="completebar"><label><input type="checkbox" data-complete="m09"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m10" data-search><div class="chapter-kicker">Modulo 10</div><h2>Matrici: righe, colonne e tipi</h2><pre><code class="language-cpp">const int COLONNE = 4;
+int m[3][COLONNE] = {};
+
+void stampa(const int m[][COLONNE], int righe) {
+    for (int r = 0; r &lt; righe; ++r) {
+        for (int c = 0; c &lt; COLONNE; ++c)
+            cout &lt;&lt; m[r][c] &lt;&lt; ' ';
+        cout &lt;&lt; '\n';
+    }
+}
+</code></pre>
+<p>Nell’array bidimensionale statico, ogni elemento dell’array esterno è una riga di larghezza fissa. Il compilatore deve conoscere la dimensione delle righe per calcolare gli spostamenti.</p>
+<p><strong>Una matrice <code>int m[R][C]</code> non è un <code>int**</code>.</strong> Quando decade a puntatore, punta a una riga (<code>int (*)[C]</code>). Un <code>int**</code>, invece, può puntare a un array di puntatori a righe allocate separatamente. La sintassi <code>m[r][c]</code> può apparire uguale, ma struttura e tipo sono differenti.</p>
+<p>Per trasporre una matrice <code>R×C</code>, il risultato ha dimensione <code>C×R</code> e vale <code>t[c][r] = m[r][c]</code>. La diagonale principale ha <code>r==c</code>; sopra di essa <code>c&gt;r</code>, o <code>c&gt;=r</code> se la consegna include la diagonale. Su una matrice rettangolare non dare per scontato che esista una diagonale lunga quanto entrambe le dimensioni.</p>
+<p>La disposizione in memoria è per righe. Se usi un <strong>vero buffer monodimensionale</strong> di <code>R*C</code> elementi, la posizione <code>(r,c)</code> corrisponde a <code>buffer[r*C+c]</code>. Per una matrice statica bidimensionale, usa il tipo a righe corretto: attraversarla tutta partendo dal puntatore al primo elemento della prima riga non è una scorciatoia da assumere portabile per l’aritmetica dei puntatori C++.</p>
+<p><strong>Esercizi.</strong> Base: somma di ogni riga. Intermedio: trasposta di una matrice 2×3. Verifica autonoma: estrai una sottomatrice, limitando la porzione quando la richiesta supera i bordi; dichiara come gestisci coordinate iniziali non valide. La versione dinamica arriva nel modulo 13.</p>
+<p><strong>Passa oltre se</strong> distingui il numero di righe dal numero di colonne e sai scrivere la firma corretta di una funzione.</p>
+<p><strong>Collegamenti:</strong> teoria 06 e 08; repo: <code>10-11-26/es.cc</code>, <code>es2.cc</code>; laboratorio 21, pagina PDF 4.</p><div class="completebar"><label><input type="checkbox" data-complete="m10"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m11" data-search><div class="chapter-kicker">Modulo 11</div><h2>Stringhe C: caratteri più terminatore</h2><p>Una stringa C è una sequenza di caratteri terminata da <code>\0</code>. Un array di caratteri non è necessariamente una stringa.</p>
+<pre><code class="language-cpp">char parola[6] = &quot;ciao&quot;; // c, i, a, o, \0, \0
+</code></pre>
+<p>La capacità è 6; la lunghezza della stringa è 4. Per memorizzare <code>n</code> caratteri di testo servono almeno <code>n+1</code> celle. Il terminatore non è il carattere <code>'0'</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Operazione</th>
+<th>Significato</th>
+<th>Condizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>strlen(s)</code></td>
+<td>Numero di caratteri prima di <code>\0</code></td>
+<td>Deve esistere un terminatore raggiungibile</td>
+</tr>
+<tr>
+<td><code>strcmp(a,b)</code></td>
+<td>Confronto lessicografico</td>
+<td>Restituisce 0 se le stringhe coincidono</td>
+</tr>
+<tr>
+<td><code>strcpy(dst,src)</code></td>
+<td>Copia, incluso il terminatore</td>
+<td>Destinazione abbastanza capiente</td>
+</tr>
+<tr>
+<td><code>strcat(dst,src)</code></td>
+<td>Accoda una stringa all’altra</td>
+<td>Spazio per entrambe e <code>\0</code></td>
+</tr>
+</tbody>
+</table>
+<p>Queste funzioni sono in <code>&lt;cstring&gt;</code> e possono essere vietate da una singola consegna. Per confrontare stringhe non usare <code>a==b</code>: con puntatori confronti gli indirizzi.</p>
+<p><code>cin &gt;&gt; parola</code> legge una parola, saltando spazi iniziali e fermandosi al prossimo separatore. Per limitare l’estrazione in C++17:</p>
+<pre><code class="language-cpp">#include &lt;iomanip&gt;
+char parola[31];
+cin &gt;&gt; setw(31) &gt;&gt; parola; // fino a 30 caratteri, più terminatore
+</code></pre>
+<p>Il limite deve essere reimpostato per ogni lettura necessaria. <code>cin.getline(buffer, capacita)</code> legge anche gli spazi fino al newline; consuma il delimitatore senza copiarlo. Se una lettura <code>&gt;&gt;</code> ha lasciato un newline, un successivo <code>getline</code> può leggere subito una riga vuota. Non consumare indiscriminatamente il primo carattere di una riga valida: decidi il passaggio fra letture in base al formato.</p>
+<p>Una scansione manuale termina quando <code>s[i]=='\0'</code>; se stai trattando un generico vettore di caratteri, invece, usa la dimensione esplicita. Gli array di destinazione dell’esercizio <code>get_elements</code> non vanno automaticamente trattati come stringhe terminate.</p>
+<p><strong>Esercizi.</strong> Base: calcola la lunghezza senza <code>strlen</code>. Intermedio: conta vocali e sostituisci un carattere. Verifica autonoma: controlla un palindromo senza <code>std::string</code>, gestendo anche stringa vuota e un solo carattere; controlla i limiti prima di accedere alla fine.</p>
+<p><strong>Passa oltre se</strong> distingui capacità, lunghezza e terminatore e sai spiegare cosa legge ciascuna funzione di input.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1485026">teoria 07</a>; repo: <code>12-11-26/esPunteggio.cc</code>, <code>esInterParole.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m11"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m12" data-search><div class="chapter-kicker">Modulo 12</div><h2>File di testo, stream e argomenti del main</h2><pre><code class="language-cpp">#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+using namespace std;
+
+int main(int argc, char* argv[]) {
+    if (argc != 2) return 1;
+    ifstream input(argv[1]);
+    if (!input) return 2;
+    int numero = 0, somma = 0;
+    while (input &gt;&gt; numero) somma += numero;
+    if (!input.eof()) return 3;
+    cout &lt;&lt; somma &lt;&lt; '\n';
+    return 0;
+}
+</code></pre>
+<p><code>argc</code> conta anche il nome del programma; <code>argv[0]</code> lo rappresenta normalmente e <code>argv[1]</code> è il primo argomento dell’utente. Verifica <code>argc</code> prima di accedere alle posizioni. Il tipo degli argomenti è testuale: <code>atoi</code> converte un intero ma non offre una buona distinzione fra zero valido e testo non valido.</p>
+<table>
+<thead>
+<tr>
+<th>Scelta</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ifstream</code> / <code>ios::in</code></td>
+<td>Lettura</td>
+</tr>
+<tr>
+<td><code>ofstream</code> / <code>ios::out</code></td>
+<td>Scrittura; nell’uso ordinario può troncare il file esistente</td>
+</tr>
+<tr>
+<td><code>ios::app</code></td>
+<td>Scrittura sempre in fondo</td>
+</tr>
+<tr>
+<td><code>get(c)</code></td>
+<td>Legge un singolo carattere, inclusi spazi e newline</td>
+</tr>
+<tr>
+<td><code>put(c)</code></td>
+<td>Scrive un singolo carattere</td>
+</tr>
+<tr>
+<td><code>getline(buf,cap)</code></td>
+<td>Legge una riga in un buffer limitato</td>
+</tr>
+<tr>
+<td><code>clear()</code></td>
+<td>Ripristina i flag di stato dello stream</td>
+</tr>
+<tr>
+<td><code>seekg(0, ios::beg)</code></td>
+<td>Sposta la posizione di lettura all’inizio di un file seekable</td>
+</tr>
+</tbody>
+</table>
+<p>Il ciclo corretto mette la lettura nella condizione: <code>while(input &gt;&gt; x)</code> oppure <code>while(input.get(c))</code>. <strong><code>while(!input.eof())</code> non predice la riuscita della prossima lettura.</strong> Può causare un’elaborazione in più o non gestire altri errori.</p>
+<p><code>eof()</code> segnala che un’operazione ha incontrato la fine; <code>fail()</code> segnala il fallimento di un’operazione; <code>bad()</code> problemi più gravi dello stream. EOF e fallimento non sono sinonimi. Per rileggere dopo la fine spesso servono prima <code>clear()</code>, poi <code>seekg(...)</code>.</p>
+<p>Contare righe e contare record validi non è la stessa cosa. Con un record composto da cinque campi, la dimensione logica cresce dopo aver letto con successo tutti i campi. Un file può contenere righe vuote o dati malformati.</p>
+<p>Se devi troncare una parola a quattro caratteri, devi comunque consumare il resto di quella parola: una lettura limitata lascia il residuo nello stream. Nei problemi d’esame questo dettaglio cambia il risultato.</p>
+<p><strong>Esercizi.</strong> Base: copia un file carattere per carattere. Intermedio: sostituisci una lettera mantenendo tutti gli spazi. Verifica autonoma: leggi record da file e conta soltanto quelli completi; prova file vuoto, inesistente, senza newline finale e con un record incompleto. Specifica se fermarti o segnalare l’errore.</p>
+<p><strong>Passa oltre se</strong> sai scegliere fra lettura per carattere, parola, riga e record e sai spiegare perché il ciclo dipende dalla lettura.</p>
+<p><strong>Collegamenti:</strong> teoria 07; repo: <code>12-11-26/es2.cc</code>, <code>es3.cc</code>, <code>esSostLettera.cc</code>, <code>escalc.cc</code>, <code>24-11-26/Esercizio1/main.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m12"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m13" data-search><div class="chapter-kicker">Modulo 13</div><h2>Memoria dinamica e proprietà dei dati</h2><p>Quando la dimensione è nota soltanto durante l’esecuzione, nel modello del corso puoi allocare un array con <code>new[]</code>.</p>
+<pre><code class="language-cpp">int* v = new int[n]{}; // n validato prima; elementi inizializzati a zero
+// usa v[0] ... v[n-1]
+delete[] v;
+v = nullptr;
+</code></pre>
+<p>Abbina <code>new T</code> a <code>delete</code> e <code>new T[n]</code> a <code>delete[]</code>. Il puntatore locale e l’oggetto dinamico hanno durate differenti: perdere il puntatore non distrugge l’oggetto allocato. Ogni risorsa deve avere un responsabile chiaro della liberazione.</p>
+<table>
+<thead>
+<tr>
+<th>Errore</th>
+<th>Che cosa succede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memory leak</td>
+<td>Perdi la possibilità di liberare memoria ancora allocata</td>
+</tr>
+<tr>
+<td>Dangling pointer</td>
+<td>Conservi un indirizzo di memoria già liberata</td>
+</tr>
+<tr>
+<td>Use after free</td>
+<td>Accedi attraverso quell’indirizzo non più valido</td>
+</tr>
+<tr>
+<td>Double delete</td>
+<td>Liberi due volte la stessa allocazione</td>
+</tr>
+<tr>
+<td>Deallocazione sbagliata</td>
+<td>Mischi <code>delete</code> e <code>delete[]</code></td>
+</tr>
+</tbody>
+</table>
+<p>Impostare un puntatore a <code>nullptr</code> dopo la liberazione non azzera le sue eventuali copie. <code>delete nullptr</code> è lecito e non fa nulla.</p>
+<p><code>new</code> ordinario, in caso di fallimento, segnala normalmente un’eccezione <code>std::bad_alloc</code>; <code>new (nothrow)</code> con <code>&lt;new&gt;</code> restituisce <code>nullptr</code>, da controllare. Non leggere <code>n</code>, usarlo in un’allocazione e validarlo solo dopo.</p>
+<h3>Matrice con righe allocate separatamente</h3>
+<pre><code class="language-cpp">int** m = new int*[righe];
+for (int r = 0; r &lt; righe; ++r)
+    m[r] = new int[colonne]{};
+
+// elaborazione
+
+for (int r = 0; r &lt; righe; ++r)
+    delete[] m[r];
+delete[] m;
+m = nullptr;
+</code></pre>
+<p>Lo schema mostra il percorso di successo. In una versione robusta devi liberare le righe già create anche se una delle allocazioni successive fallisce. Non assumere che le righe siano contigue fra loro.</p>
+<p>Un’altra rappresentazione usa un unico array <code>new int[righe*colonne]</code> con indice <code>r*colonne+c</code>: cambia il contratto delle funzioni. Non passare indifferentemente entrambe le rappresentazioni a una funzione <code>int**</code>.</p>
+<p>Per restituire al chiamante una matrice appena allocata puoi usare un risultato <code>Pixel**</code> oppure un parametro <code>Pixel**&amp; image</code>. Il riferimento agisce sul puntatore del chiamante. Nel caricamento di un file, un buon schema è costruire prima una nuova matrice completa e sostituire quella precedente solo dopo il successo.</p>
+<p><strong>Esercizi.</strong> Base: crea, riempi, stampa e libera un array di dimensione letta. Intermedio: fai lo stesso con una matrice rettangolare. Verifica autonoma: scrivi una funzione che costruisca un nuovo array e ne comunichi dimensione e puntatore al chiamante; descrivi chi deve liberarlo.</p>
+<p><strong>Passa oltre se</strong> per ogni <code>new</code> sai indicare il <code>delete</code> corrispondente e la durata dell’allocazione.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1488920">teoria 08</a>; repo: <code>10-11-26/es.cc</code>, <code>19-11-26/es2.cc</code>, <code>10-12-26/immagine.cpp</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m13"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m14" data-search><div class="chapter-kicker">Modulo 14</div><h2>Struct e array di record</h2><p>Una <code>struct</code> raggruppa campi che descrivono lo stesso oggetto.</p>
+<pre><code class="language-cpp">struct Studente {
+    char nome[30];
+    int matricola;
+    double media;
+};
+
+Studente s = {&quot;Ada&quot;, 123, 28.5};
+Studente* p = &amp;s;
+cout &lt;&lt; s.matricola &lt;&lt; ' ' &lt;&lt; p-&gt;media;
+</code></pre>
+<p><code>.</code> accede a un campo dell’oggetto; <code>-&gt;</code> accede a un campo dell’oggetto puntato: <code>p-&gt;media</code> equivale a <code>(*p).media</code>.</p>
+<p>L’assegnazione fra struct copia i campi. Un campo array incorporato viene copiato; un campo puntatore copia l’indirizzo, <strong>non</strong> duplica automaticamente i dati dinamici puntati. Due copie possono quindi condividere la stessa allocazione e rischiare una doppia liberazione se non è chiara la proprietà.</p>
+<p>Una struct può contenere altre struct. Può anche contenere un puntatore a oggetti del proprio tipo, come un nodo di lista; non può contenere direttamente un campo del proprio stesso tipo con dimensione infinita.</p>
+<p>Con <code>Studente studenti[100]</code> hai cento oggetti; con <code>Studente* studenti[100]</code> hai cento puntatori, da inizializzare e gestire. Con un array dinamico di puntatori:</p>
+<pre><code class="language-cpp">Studente** database = new Studente*[capacita]{};
+</code></pre>
+<p>Le parentesi graffe inizializzano i puntatori a null. Tieni separato il numero di studenti effettivamente caricati. Al termine libera gli studenti posseduti dall’array e poi l’array di puntatori.</p>
+<p>Puoi ordinare un array di struct per matricola oppure un array di puntatori ai record. Se più indici puntano agli stessi studenti, i record devono essere distrutti una volta sola. Per cercare per nome/cognome usa il confronto fra stringhe, non quello fra indirizzi.</p>
+<p><strong>Esercizi.</strong> Base: crea e stampa uno studente. Intermedio: trova uno studente per matricola in un array. Verifica autonoma: carica da file fino a una capacità specificata, gestisci un file con meno record del previsto e libera tutto correttamente.</p>
+<p><strong>Passa oltre se</strong> sai disegnare la differenza fra array di oggetti e array di puntatori a oggetti.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1491345">teoria 09</a>; repo: <code>19-11-26/</code>, <code>24-11-26/Esercizio1/sportello.h</code>, <code>10-12-26/immagine.h</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m14"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m15" data-search><div class="chapter-kicker">Modulo 15</div><h2>Scope, durata e programmi su più file</h2><p><strong>Scope</strong> è l’ambito del nome; <strong>visibilità</strong> indica quale dichiarazione è individuata da un punto del codice; <strong>durata</strong> descrive quando l’oggetto esiste. Un nome interno può nasconderne uno esterno senza distruggere l’oggetto esterno.</p>
+<table>
+<thead>
+<tr>
+<th>Oggetto</th>
+<th>Durata nel modello del corso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Locale automatico</td>
+<td>Fino all’uscita dal blocco/chiamata</td>
+</tr>
+<tr>
+<td>Globale o con durata statica</td>
+<td>Per l’esecuzione del programma</td>
+</tr>
+<tr>
+<td>Dinamico</td>
+<td>Dall’allocazione alla relativa deallocazione</td>
+</tr>
+</tbody>
+</table>
+<p><code>static</code> locale conserva il valore fra chiamate e inizializza l’oggetto una sola volta quando previsto dal linguaggio; l’inizializzazione dinamica di una variabile statica locale avviene alla prima esecuzione della dichiarazione. <code>static</code> a livello di file limita il collegamento al file. <code>extern</code> può dichiarare una variabile definita altrove. Conoscere queste possibilità non significa poterle usare in ogni esercizio: alcune consegne d’esame vietano globali e static.</p>
+<p>Organizzazione tipica: un file principale e, per ogni modulo, un header con l’interfaccia e un sorgente con le definizioni.</p>
+<pre><code class="language-cpp">// calcoli.h
+#ifndef CALCOLI_H
+#define CALCOLI_H
+int doppio(int x);
+#endif
+</code></pre>
+<pre><code class="language-cpp">// calcoli.cc
+#include &quot;calcoli.h&quot;
+int doppio(int x) { return 2 * x; }
+</code></pre>
+<p>Il file principale include <code>calcoli.h</code> e chiama <code>doppio</code>. Compila e collega i sorgenti:</p>
+<pre><code class="language-bash">g++ -std=c++17 -Wall -Wextra -pedantic main.cc calcoli.cc -o programma
+</code></pre>
+<p>Non includere il <code>.cc</code> per aggirare il linking: includi l’header e collega le definizioni. Le guardie evitano inclusioni ripetute nello stesso sorgente. In generale una funzione ordinaria non-inline deve avere un’unica definizione nel programma; ripetere definizioni in più unità può causare errori di collegamento.</p>
+<p><strong>Esercizi.</strong> Base: separa una funzione in header e sorgente. Intermedio: separa tipo <code>Studente</code> e funzioni in un modulo. Verifica autonoma: compila il progetto senza includere i sorgenti fra loro e spiega cosa succede se dimentichi uno dei <code>.cc</code> nel comando.</p>
+<p><strong>Passa oltre se</strong> sai distinguere un errore del compilatore da <code>undefined reference</code> del linker.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1492212">teoria 10</a>; repo: <code>24-11-26/Esercizio1/</code>, <code>26-11-26/prime.h</code>, <code>prime.cc</code>, <code>10-12-26/immagine.h</code>, <code>immagine.cpp</code>, <code>main.cpp</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m15"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m16" data-search><div class="chapter-kicker">Modulo 16</div><h2>Liste concatenate: modificare i collegamenti</h2><pre><code class="language-cpp">struct Nodo {
+    int valore;
+    Nodo* next;
+};
+typedef Nodo* Lista;
+</code></pre>
+<p>La testa punta al primo nodo; l’ultimo ha <code>next==nullptr</code>; la lista vuota ha testa nulla. I nodi non devono essere contigui. Per raggiungere il nodo in posizione <code>i</code> occorre percorrere i collegamenti.</p>
+<pre><code class="language-cpp">void inserisciTesta(Lista&amp; testa, int x) {
+    testa = new Nodo{x, testa};
+}
+
+void distruggi(Lista&amp; testa) {
+    while (testa != nullptr) {
+        Nodo* prossimo = testa-&gt;next;
+        delete testa;
+        testa = prossimo;
+    }
+}
+</code></pre>
+<p>Il riferimento alla testa serve perché la funzione può cambiarla. Durante la distruzione il prossimo indirizzo va salvato <strong>prima</strong> di cancellare il nodo corrente.</p>
+<p>Per cancellare un nodo generico devi collegare il precedente al successivo. Se è il primo nodo cambia la testa. Dopo la cancellazione non leggere più il nodo cancellato. Se stai eliminando tutte le occorrenze, fai attenzione a due nodi consecutivi da eliminare: non avanzare saltando il secondo.</p>
+<p>Per inserire in una lista ordinata trovi prima il punto corretto, poi modifichi i link. Con un puntatore alla coda, l’inserimento in fondo può essere O(1); senza, trovare il fondo costa O(n). L’inserimento è costante solo <strong>una volta già noto il punto e i collegamenti necessari</strong>.</p>
+<p><strong>Stampare al contrario non è invertire la lista.</strong> La stampa ricorsiva dopo la chiamata cambia l’ordine dell’output; un’inversione reale cambia tutti i <code>next</code>. Per invertirli, mantieni precedente, corrente e successivo, salvando il successivo prima di cambiare il collegamento.</p>
+<p>Una lista doppiamente concatenata aggiunge <code>prev</code>: aggiornare un collegamento richiede mantenere coerente anche l’altro verso. Le operazioni sui nodi interni non bastano per gestire automaticamente testa e coda. Le liste circolari, richiamate nel laboratorio 20, non terminano con un puntatore nullo: la visita deve avere una condizione coerente con la circolarità.</p>
+<p><strong>Esercizi.</strong> Base: lunghezza e stampa. Intermedio: inserimento in testa/coda e rimozione della prima occorrenza. Verifica autonoma: elimina tutti i valori non primi da una lista, poi distruggila; prova lista vuota, tutti da eliminare, testa da eliminare, due eliminazioni consecutive e nessuna eliminazione.</p>
+<p><strong>Passa oltre se</strong> sai disegnare ogni modifica dei link prima di scriverla e non accedi a nodi deallocati.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1492213">teoria 11</a>; repo: <code>26-11-26/liste.cc</code>, <code>prime.cc</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m16"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m17" data-search><div class="chapter-kicker">Modulo 17</div><h2>ADT, pile e code</h2><p>Un <strong>tipo di dato astratto</strong> descrive valori, operazioni ed errori senza vincolarsi a una rappresentazione. Una pila può essere realizzata con un array oppure una lista mantenendo la stessa interfaccia. Nei problemi che forniscono un modulo, rispetta le operazioni disponibili: non assumere che <code>pop</code> restituisca il dato se l’header prevede <code>top</code> e <code>pop</code> separati.</p>
+<table>
+<thead>
+<tr>
+<th>Struttura</th>
+<th>Regola</th>
+<th>Inserisci 1, 2, 3: ordine di estrazione</th>
+<th>Operazioni tipiche</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pila / stack</td>
+<td>LIFO: esce l’ultimo entrato</td>
+<td>3, 2, 1</td>
+<td><code>push</code>, <code>top</code>, <code>pop</code></td>
+</tr>
+<tr>
+<td>Coda / queue</td>
+<td>FIFO: esce il primo entrato</td>
+<td>1, 2, 3</td>
+<td><code>enqueue</code>, <code>first</code>, <code>dequeue</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Pila</h3>
+<p>Con un array e contatore <code>h</code>, <code>h</code> è il numero di elementi e la posizione del prossimo inserimento. Vuota se <code>h==0</code>, piena se <code>h==capacita</code>; la cima è <code>v[h-1]</code>. Controlla prima di accedervi. Con una lista, inserisci e rimuovi in testa. Le operazioni principali sono O(1) nel modello del corso.</p>
+<h3>Coda</h3>
+<p>Con una lista conserva <strong>front e back</strong>: inserisci dietro e rimuovi davanti. Quando estrai l’unico elemento, entrambi devono tornare nulli. Cercare sempre la fine della lista renderebbe ogni inserimento O(n).</p>
+<p>Con un array usa un <strong>buffer circolare</strong>. Le slide usano <code>h</code> per il prossimo elemento da estrarre e <code>t</code> per la prossima posizione di inserimento:</p>
+<ul>
+<li>successivo indice: <code>(i+1)%capacita</code>;</li>
+<li>coda vuota: <code>h==t</code>;</li>
+<li>coda piena: <code>(t+1)%capacita==h</code>;</li>
+<li>posti utilizzabili: <code>capacita-1</code>, perché una cella distingue pieno da vuoto.</li>
+</ul>
+<p>Con altre rappresentazioni, per esempio un contatore aggiuntivo, puoi usare tutti i posti. Non mescolare le condizioni di una rappresentazione con gli aggiornamenti di un’altra.</p>
+<h3>Applicazioni da riconoscere</h3>
+<p>Per bilanciare parentesi, una pila conserva le aperture non ancora chiuse: una chiusura senza apertura corrispondente fallisce subito; alla fine la pila deve essere vuota. Un semplice conteggio totale non distingue <code>)(</code> da <code>()</code>.</p>
+<p>In una calcolatrice <strong>RPN</strong>, un numero viene inserito nella pila; un operatore estrae due operandi. Se estrai prima <code>b</code> e poi <code>a</code>, calcola <code>a op b</code>: l’ordine conta per sottrazione e divisione. Il risultato torna in pila.</p>
+<p>Una coda a priorità, nell’esempio delle slide, è un array di code FIFO, una per livello: servi prima la priorità più alta secondo la convenzione scelta, preservando l’ordine di arrivo a pari livello.</p>
+<p><strong>Esercizi.</strong> Base: realizza push/pop e enqueue/dequeue su interi. Intermedio: parentesi bilanciate e inversione di una pila usando una coda. Verifica autonoma: calcola ricorsivamente la somma delle cifre degli interi di una pila e ripristina gli stessi valori nello stesso ordine; non usare cicli se la consegna li vieta.</p>
+<p>Per quest’ultima verifica, ragiona su quale valore devi ricordare durante la chiamata ricorsiva e su quale operazione va fatta in risalita. Copiare soltanto il puntatore alla testa non crea una pila indipendente: una <code>pop</code> che dealloca può invalidare anche l’altra vista.</p>
+<p><strong>Passa oltre se</strong> distingui comportamento astratto, rappresentazione concreta ed effetti delle operazioni.</p>
+<p><strong>Collegamenti:</strong> <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1494287">teoria 12</a>; <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1496109">laboratorio 20</a>; <a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1499132">esempi del 14 dicembre</a>, cartella <code>es3-bis</code>.</p><div class="completebar"><label><input type="checkbox" data-complete="m17"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m18" data-search><div class="chapter-kicker">Modulo 18</div><h2>Alberi binari e alberi di ricerca</h2><p>Un albero rappresenta una gerarchia. Nell’albero con radice, la radice non ha padre; una foglia non ha figli. Un albero <strong>binario</strong> distingue figlio sinistro e destro, ciascuno eventualmente assente.</p>
+<pre><code class="language-cpp">struct NodoAlbero {
+    int valore;
+    NodoAlbero* left;
+    NodoAlbero* right;
+};
+typedef NodoAlbero* Albero;
+</code></pre>
+<p>Un albero di ricerca binaria (<strong>BST</strong>) impone un ordine a <strong>tutti</strong> i valori dei sottoalberi. Nella convenzione delle slide, ogni valore a sinistra è minore del nodo; a destra è maggiore o uguale. Non basta confrontare soltanto i figli diretti. La gestione dei duplicati deve essere coerente con la specifica.</p>
+<pre><code class="language-cpp">bool contiene(Albero t, int x) {
+    if (t == nullptr) return false;
+    if (x == t-&gt;valore) return true;
+    if (x &lt; t-&gt;valore) return contiene(t-&gt;left, x);
+    return contiene(t-&gt;right, x);
+}
+</code></pre>
+<p>Per inserire, segui lo stesso confronto; quando raggiungi un puntatore nullo, sostituiscilo con un nuovo nodo. La funzione può ricevere <code>Albero&amp;</code> perché deve modificare anche la radice di un sottoalbero vuoto.</p>
+<table>
+<thead>
+<tr>
+<th>Visita</th>
+<th>Ordine</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preordine</td>
+<td>Nodo, sinistra, destra</td>
+<td>Elaborazione del padre prima dei figli</td>
+</tr>
+<tr>
+<td>Inordine</td>
+<td>Sinistra, nodo, destra</td>
+<td>Restituisce i valori ordinati in un BST</td>
+</tr>
+<tr>
+<td>Postordine</td>
+<td>Sinistra, destra, nodo</td>
+<td>Dealloca prima i figli, poi il padre</td>
+</tr>
+</tbody>
+</table>
+<p>Le slide contano l’<strong>altezza in nodi</strong>: albero vuoto 0, singolo nodo 1. In questa convenzione, <code>altezza(t)=1+max(altezza(left),altezza(right))</code>. Altri testi contano gli archi: controlla sempre la convenzione.</p>
+<p>Per <code>n</code> nodi, l’altezza minima è <code>ceil(log2(n+1))</code>, quella massima <code>n</code>. Le slide chiamano «completo» il caso con <code>n=2^h−1</code>, con tutti i livelli pieni; altrove si usa spesso il termine «perfetto». Qui riconosci la definizione effettiva del corso, senza trasferire automaticamente i nomi da altri testi. «Bilanciato» indica nelle slide un’altezza minima; non serve aggiungere gli algoritmi di bilanciamento AVL, che non sono trattati in questi materiali.</p>
+<p>Ricerca e inserimento in un BST costano O(h): O(log n) con altezza logaritmica, O(n) se degenera in una catena. Inserire numeri già ordinati in un BST elementare può produrre proprio quella catena. La visita di tutti i nodi è O(n).</p>
+<p>Un albero può anche essere rappresentato in array: radice in <code>v[0]</code>, figli di <code>i</code> in <code>2*i+1</code> e <code>2*i+2</code>. Serve rappresentare le posizioni vuote; una struttura molto sbilanciata spreca molte celle.</p>
+<p>Applicazioni delle slide: rubrica ordinata per cognome; due alberi che condividono persone ma usano criteri diversi; espressioni con numeri nelle foglie e operatori nei nodi interni. Per valutare un’espressione, valuti ricorsivamente i due sottoalberi e applichi l’operatore. Se due alberi condividono i record, libera i record una sola volta. La rimozione da BST non viene sviluppata nelle slide: è un’estensione, non un prerequisito che questa guida aggiunge.</p>
+<p><strong>Esercizi.</strong> Base: disegna il BST ottenuto inserendo 8, 3, 10, 1, 6. Intermedio: ricerca, numero di nodi, altezza e stampa inordine. Verifica autonoma: inserimento ricorsivo e distruzione in postordine, provando albero vuoto, un nodo, duplicati e sequenza crescente.</p>
+<p><strong>Passa oltre se</strong> sai spiegare perché la ricerca può scartare un intero sottoalbero e perché la distruzione visita i figli prima del padre.</p>
+<p><strong>Collegamenti:</strong> teoria 12, pagine PDF 35–74. Nella tua repo consultata non ci sono sorgenti dedicati agli alberi.</p><div class="completebar"><label><input type="checkbox" data-complete="m18"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m19" data-search><div class="chapter-kicker">Modulo 19</div><h2>Verso l’esame: combinare gli strumenti</h2><p>La presentazione iniziale del corso descrive una prova pratica di <strong>2 ore</strong>, con <strong>3 esercizi e uno facoltativo molto difficile per la lode</strong>, in modalità open-book con limiti agli accessi esterni. È quanto riportato nelle slide dell’8 settembre: prima dell’appello controlla gli annunci aggiornati e le istruzioni della prova, soprattutto modalità, materiali e strumenti ammessi. Non assumere che open-book significhi accesso libero a Internet o assistenti AI.</p>
+<h3>Procedimento da ripetere per ogni problema</h3>
+<ol>
+<li>Individua input, output, precondizioni ed effetti richiesti.</li>
+<li>Evidenzia i vincoli: ricorsione obbligatoria, cicli vietati, librerie ammesse, firme, file modificabili, ordine da preservare.</li>
+<li>Scegli le strutture e chi ne possiede la memoria.</li>
+<li>Scomponi il calcolo e stabilisci casi base o invarianti.</li>
+<li>Implementa un percorso completo semplice, compila e prova un caso piccolo.</li>
+<li>Controlla vuoto, singolo elemento, assenza di risultati, duplicati e memoria.</li>
+</ol>
+<p>Una soluzione che funziona sull’esempio ma viola un vincolo non soddisfa la consegna. Se è vietato usare cicli, anche una funzione di libreria o ausiliaria che li nasconde può essere esclusa dal testo.</p>
+<h3>Sequenza di problemi combinati</h3>
+<table>
+<thead>
+<tr>
+<th>Ordine</th>
+<th>Problema e fonte</th>
+<th>Competenze da verificare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Media di numeri in codice unario — lab 21, PDF p. 3</td>
+<td>File, parole, conteggio manuale, troncamento, append</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Sottomatrice limitata ai bordi — lab 21, PDF p. 4</td>
+<td>Matrice dinamica, indici, deallocazione</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Numeri esagonali — lab 22, PDF p. 2</td>
+<td>Array dinamico, formula <code>i*(2*i-1)</code>, ricorsione senza cicli</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Rotazione a sinistra — lab 22, PDF p. 3</td>
+<td>Array, indice e ricorsione; <code>j=0</code>, <code>n=1</code>, <code>j&gt;=n</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Pattern contiguo in un array — lab 21, PDF p. 2</td>
+<td>Ricorsione, dimensioni residue, confronto di segmenti</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Archivio abbonamenti — tua repo del 24/11</td>
+<td>Record, capacità, file, menu e moduli</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Pixel image — lab 22, PDF pp. 4–6</td>
+<td>Struct, matrice dinamica, salvataggio/caricamento, moduli</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Pila di regali e coda di regali — lab 21, PDF pp. 5–6</td>
+<td>ADT di struct, caricamento da file, consumo ricorsivo della coda</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Base 36 con chiave — archivio del 09/12, <code>Lab01/es1</code></td>
+<td><code>argc/argv</code>, token lunghi, conversioni, cifratura e output</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>get_elements</code> — archivio del 09/12, <code>Lab01/es2</code></td>
+<td>Filtraggio e trasformazione, dimensioni e allocazione ricorsive</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>estrai</code> sui dipendenti — archivio del 14/12, <code>es3</code></td>
+<td>Liste, conteggio occorrenze, costruzione di una nuova lista</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>calcola</code> senza modificare la pila — archivio del 14/12, <code>es3-bis</code></td>
+<td>Ricorsione, cifre, ripristino dello stato e rispetto dell’ADT</td>
+</tr>
+</tbody>
+</table>
+<p>L’esercizio Pixel comprende anche l’edge detection: crea una <strong>nuova</strong> immagine e confronta i pixel con i vicini usando la distanza di Manhattan RGB, somma dei valori assoluti delle differenze dei tre canali. Non modificare la sorgente mentre la stai ancora usando per calcolare il risultato. La scelta dei vicini e il trattamento dei bordi vanno esplicitati; non inventare una convenzione attribuendola alla consegna.</p>
+<p>Per <code>get_elements</code>, distingui «array di char» e «stringa» e leggi la variante precisa: cambiano classi di caratteri, destinazioni e trasformazioni. Per <code>calcola</code> esistono varianti di somma e prodotto: cambia anche il caso vuoto, da seguire secondo il testo, non secondo un’abitudine.</p>
+<h3>Errori reali della repo da trasformare in esercizi</h3>
+<p>Queste osservazioni riguardano il codice della revisione consultata. Non sono una valutazione della tua preparazione e non costituiscono un audit completo. I file originali non sono stati modificati.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Osservazione verificata</th>
+<th>Che cosa ripassare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>24-09-26/esercizio.cc</code></td>
+<td>Usa <code>valido</code> senza dichiararlo; la parte finale della conversione contiene anche espressioni da rivedere</td>
+<td>Compilazione, validazione e caratteri</td>
+</tr>
+<tr>
+<td><code>24-09-26/operatori.cc</code></td>
+<td>Ridichiara <code>risultato</code> più volte nello stesso scope</td>
+<td>Dichiarazione contro assegnazione</td>
+</tr>
+<tr>
+<td><code>1-10-26/README.md</code></td>
+<td>Descrive un conflitto fra nomi <code>max/min</code> che nel sorgente attuale è già stato rimosso</td>
+<td>Verificare sempre il codice attuale</td>
+</tr>
+<tr>
+<td><code>6-10-26/esercizio3.cc</code></td>
+<td>L’intervallo numerico unico delle lettere include simboli fra maiuscole e minuscole</td>
+<td>Condizioni su caratteri</td>
+</tr>
+<tr>
+<td><code>6-10-26/lezione.cc</code></td>
+<td>Dichiara <code>j</code> per il secondo ciclo, ma usa ancora <code>i</code></td>
+<td>Tracciamento e variabili di controllo</td>
+</tr>
+<tr>
+<td><code>8-10-26/conversioneBinDec.cc</code>, <code>seriePi.cc</code>, <code>indovinaIlNum.cc</code></td>
+<td>Conversione con main vuoto; serie senza implementazione; gioco senza aggiornamento della condizione di vittoria</td>
+<td>Consegnare un algoritmo completo</td>
+</tr>
+<tr>
+<td><code>8-10-26/testDiPrimalita.cc</code></td>
+<td>Il caso 1 non viene escluso e il ciclo non trova una normale uscita</td>
+<td>Dominio e casi base</td>
+</tr>
+<tr>
+<td><code>20-10-26/divisione.cc</code></td>
+<td>Stampa un errore per divisore 0 ma poi continua il calcolo</td>
+<td>Segnalare e gestire l’errore</td>
+</tr>
+<tr>
+<td><code>22-10-26/fib.cc</code></td>
+<td>Non calcola Fibonacci: conta una cifra; con cifra 0 conta anche lo zero del caso terminale</td>
+<td>Leggere il codice, non soltanto il nome</td>
+</tr>
+<tr>
+<td><code>22-10-26/stampaBin.cc</code></td>
+<td>Il caso base è soltanto <code>n==1</code>; con 0 la ricorsione non termina</td>
+<td>Dominio e terminazione</td>
+</tr>
+<tr>
+<td><code>22-10-26/div.cc</code></td>
+<td>Il resto è errato in alcuni casi: per 10 e 3 si ottiene 2 invece di 1</td>
+<td>Identità <code>dividendo = divisore*quoziente + resto</code></td>
+</tr>
+<tr>
+<td><code>29-10-26/array.cc</code>, <code>es4.cc</code>, <code>10-11-26/es.cc</code></td>
+<td>Contengono dimensioni locali di array non costanti in compilazione</td>
+<td>Gli array VLA non appartengono al C++ standard</td>
+</tr>
+<tr>
+<td><code>10-11-26/es.cc</code></td>
+<td>Alloca righe dinamiche senza liberarle</td>
+<td>Proprietà e deallocazione</td>
+</tr>
+<tr>
+<td><code>19-11-26/es2.cc</code></td>
+<td>I puntatori dell’array non sono tutti inizializzati; con meno record di quelli richiesti possono essere letti o deallocati valori indeterminati</td>
+<td>Inizializzazione e dimensione logica</td>
+</tr>
+<tr>
+<td><code>24-11-26/Esercizio1/</code></td>
+<td>L’inserimento non riceve la capacità; il numero iniziale deriva dalle righe e non dai record letti; le opzioni 2 e 3 sono mostrate ma non implementate</td>
+<td>Capacità, contratti, completezza del menu</td>
+</tr>
+<tr>
+<td><code>26-11-26/prime.cc</code></td>
+<td>Per <code>n&lt;2</code> il ciclo non parte e la funzione restituisce true</td>
+<td>Definizione di numero primo</td>
+</tr>
+<tr>
+<td><code>10-12-26/es2.cc</code></td>
+<td>Gli input non sono validati; la rotazione usa uno scambio aritmetico fra <code>char</code></td>
+<td>Precondizioni e scambio con temporaneo</td>
+</tr>
+<tr>
+<td><code>10-12-26/immagine.cpp</code></td>
+<td>Il formato salva prima colonne poi righe; la consegna del lab 22 indica righe e colonne</td>
+<td>Aderenza al formato, test con immagini non quadrate</td>
+</tr>
+<tr>
+<td><code>10-12-26/</code></td>
+<td>Nei sorgenti esaminati non compare l’edge detection della terza parte del lab 22</td>
+<td>Estendere un progetto per passi</td>
+</tr>
+</tbody>
+</table>
+<p>I warning di compilazione possono aiutare, ma non sostituiscono le prove logiche: un numero primo classificato male o un file scritto nel formato sbagliato possono non generare alcun warning.</p>
+<h3>Tre verifiche di passaggio</h3>
+<p><strong>Verifica A — dopo il modulo 07.</strong> Senza appunti: una funzione con due risultati, un programma con input validato e una funzione ricorsiva con tracciamento. Spiega perché termina e quali parametri cambiano.</p>
+<p><strong>Verifica B — dopo il modulo 16.</strong> Carica record da un file, filtra i dati, costruisci una lista e distruggila. Dimostra con un esempio piccolo che non perdi dati e non liberi due volte lo stesso oggetto.</p>
+<p><strong>Verifica C — dopo il modulo 18.</strong> Una simulazione di 2 ore con tre problemi di tipo diverso: file/stringhe, ricorsione su array, struttura dinamica/ADT. È una proposta di allenamento, non una previsione della distribuzione dell’appello. In una sessione successiva includi un BST per verificare anche gli alberi.</p>
+<h3>Pianifica per padronanza, non per pagine</h3>
+<p>Una sessione da 60–90 minuti può contenere: 10–15 minuti di richiamo, 30–45 di programmazione autonoma, 15–20 di verifica e correzione. Sono tempi orientativi; per un argomento già solido puoi fare subito la verifica, per uno nuovo puoi distribuire il lavoro su più sessioni.</p>
+<p>Segna un modulo come completato soltanto dopo la prova autonoma. Se il programma compila ma non sai motivare un accesso all’array, un caso base o un <code>delete</code>, quel punto va ancora consolidato. Ripeti un esercizio simile il giorno dopo e poi dopo alcuni giorni.</p><div class="completebar"><label><input type="checkbox" data-complete="m19"> Ho superato la verifica autonoma</label><span>Segnalo solo dopo aver provato senza soluzione.</span></div></section><section class="chapter" id="m20" data-search><div class="chapter-kicker">Fonti</div><h2>Mappa delle fonti e copertura</h2><p>Le pagine indicate sono <strong>pagine PDF</strong>, perché in alcuni fascicoli la numerazione stampata nelle slide non coincide con quella del file. I link Moodle richiedono l’accesso universitario.</p>
+<table>
+<thead>
+<tr>
+<th>Fonte ufficiale letta</th>
+<th>Moduli corrispondenti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1454828">00 — Presentazione, 10/09</a></td>
+<td>Obiettivo del corso, programma, modalità inizialmente annunciate</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1461720">01 — Concetti elementari, 14/09</a></td>
+<td>01, 03</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1467437">02 — Variabili, costanti, tipi, 16/09</a></td>
+<td>02, 03</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1472318">03 — Istruzioni, 23/09</a></td>
+<td>04</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1476880">04 — Riferimenti e puntatori, 05/10</a></td>
+<td>05</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1479654">05 — Funzioni, 12/10</a></td>
+<td>06, 07</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1482884">06 — Array, 21/10</a></td>
+<td>08, 09, 10</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1485026">07 — Stringhe e file, 28/10</a></td>
+<td>11, 12</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1488920">08 — Memoria dinamica, 09/11</a></td>
+<td>13</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1491345">09 — Strutture, 16/11</a></td>
+<td>14</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1492212">10 — Strutturazione, 18/11 parte 1</a></td>
+<td>15</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1492213">11 — Liste, 18/11 parte 2</a></td>
+<td>16</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1494287">12 — Strutture dati astratte, 25/11</a></td>
+<td>17, 18</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1486990">Laboratorio 13 — Ricerca/ordinamento</a></td>
+<td>09</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1496109">Laboratorio 20 — Pile/code</a></td>
+<td>16, 17</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1497026">Laboratorio 21 — Esercizi vari</a></td>
+<td>19</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1498422">Laboratorio 22 — Esercizi vari</a></td>
+<td>07, 13, 14, 15, 19</td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1498693">Archivio esempi del 09/12</a></td>
+<td>Base 36 e varianti <code>get_elements</code></td>
+</tr>
+<tr>
+<td><a href="https://didatticaonline.unitn.it/dol/mod/resource/view.php?id=1499132">Archivio esempi del 14/12</a></td>
+<td>Liste dipendenti, ricorsione su pila</td>
+</tr>
+</tbody>
+</table>
+<p>L’archivio del 14/12 contiene anche <code>es2/main.pdf</code>, che il lettore PDF ha rilevato come privo di pagine: non ne è stata ricostruita una consegna per supposizione. Gli altri testi citati sono stati letti. Per una verifica dei requisiti d’esame fa sempre fede la consegna specifica, non i riepiloghi di questa dispensa.</p>
+<p><strong>Repository:</strong> <a href="https://github.com/alenurdewa/Programmazione1Lab">Programmazione1Lab</a>, <a href="https://github.com/alenurdewa/Programmazione1Lab/tree/4cd2e4abff85965a28b25a3a333cd97490a52a4c">revisione consultata</a>. I percorsi brevi riportati nei moduli sono relativi a questa repo. La presenza di codice non dimostra da sola la padronanza di un argomento: per questo il percorso contiene verifiche autonome.</p></section><footer class="footer">Preparato dai materiali scritti del corso di Roveri e dalla tua repo. Gli esempi sono didattici; le consegne specifiche definiscono sempre i vincoli effettivi.</footer></div></main><script>
+(()=>{'use strict';const KEY='programmazione1-2026-guide-v1';let state={done:{},theme:'light'};let persistent=true;try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&typeof saved==='object'){state.done=saved.done||{};state.theme=saved.theme==='dark'?'dark':'light'}}catch(e){persistent=false}const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){persistent=false;document.querySelector('.storage-note').textContent='Il browser non consente il salvataggio: i segni valgono per questa apertura.'}};const boxes=[...document.querySelectorAll('[data-complete]')];function refresh(){let count=0;boxes.forEach(b=>{b.checked=Boolean(state.done[b.dataset.complete]);if(b.checked)count++;document.querySelector('[data-nav="'+b.dataset.complete+'"]').classList.toggle('done',b.checked)});document.getElementById('count').textContent=count+' / 19';document.getElementById('mobilecount').textContent=count+' di 19 completati';document.getElementById('progress').value=count;document.documentElement.dataset.theme=state.theme;document.getElementById('theme').textContent=state.theme==='dark'?'Tema chiaro':'Tema scuro'}boxes.forEach(b=>b.addEventListener('change',()=>{state.done[b.dataset.complete]=b.checked;save();refresh()}));document.getElementById('theme').addEventListener('click',()=>{state.theme=state.theme==='dark'?'light':'dark';save();refresh()});document.getElementById('print').addEventListener('click',()=>window.print());document.getElementById('reset').addEventListener('click',()=>{if(confirm('Azzerare solo i moduli segnati come completati?')){state.done={};save();refresh()}});const search=document.getElementById('search');const sections=[...document.querySelectorAll('[data-search]')];const searchText=sections.map(s=>s.textContent.toLocaleLowerCase('it'));function filter(){const q=search.value.trim().toLocaleLowerCase('it');let found=0;sections.forEach((s,i)=>{const match=!q||searchText[i].includes(q);s.hidden=!match;document.querySelector('[data-nav="'+s.id+'"]').hidden=!match;if(match)found++});document.getElementById('empty').hidden=found>0;document.getElementById('results').textContent=q?found+' sezioni trovate':''}search.addEventListener('input',filter);document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();document.querySelector('.sidebar').classList.add('open');search.focus()}if(e.key==='Escape'){search.value='';filter();document.querySelector('.sidebar').classList.remove('open')}});document.getElementById('menu').addEventListener('click',()=>{const side=document.querySelector('.sidebar');side.classList.toggle('open');document.getElementById('menu').setAttribute('aria-expanded',side.classList.contains('open'))});document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.sidebar').classList.remove('open');document.getElementById('menu').setAttribute('aria-expanded','false')}));document.querySelectorAll('pre').forEach(pre=>{const wrap=document.createElement('div');wrap.className='codewrap';pre.before(wrap);wrap.append(pre);const b=document.createElement('button');b.type='button';b.className='copy';b.textContent='Copia';b.setAttribute('aria-label','Copia questo esempio di codice');wrap.append(b);b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Copiato';setTimeout(()=>b.textContent='Copia',1500)}catch(e){b.textContent='Seleziona il codice';setTimeout(()=>b.textContent='Copia',2500)}})});document.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='tablewrap';t.before(w);w.append(t)});if('IntersectionObserver'in window){const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav a.active').forEach(a=>a.classList.remove('active'));document.querySelector('[data-nav="'+e.target.id+'"]').classList.add('active')}})},{rootMargin:'-8% 0px -72% 0px',threshold:0});sections.forEach(s=>obs.observe(s))}if(!persistent)document.querySelector('.storage-note').textContent='Progressi disponibili solo per questa apertura.';refresh();filter();})();
+</script></body></html>
