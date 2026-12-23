@@ -1,0 +1,5 @@
+Mouse 3 12.50
+Tastiera 2 25.00
+Mouse 1 12.50
+Monitor 1 150.00
+Tastiera 2 25.00
